@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:45:05Z",
+  "updated": "2026-11-29T08:34:30Z",
   "zip": "90029",
   "radius_mi": 5,
   "count": 73,
@@ -53,18 +53,6 @@
       "salary_hourly": 29.67
     },
     {
-      "title": "Business Opportunity Specialist (Certification)",
-      "company": "Small Business Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894410400",
-      "salary": "76463",
-      "posted": "2026-11-27",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 76463.0,
-      "salary_hourly": 36.76
-    },
-    {
       "title": "Government Information Specialist",
       "company": "Cybersecurity and Infrastructure Security Agency",
       "location": "Location Negotiable After Selection",
@@ -99,6 +87,18 @@
       "type": "",
       "salary_annual": 125776.0,
       "salary_hourly": 60.47
+    },
+    {
+      "title": "Marriage and Family Therapist (Behavioral Health Interdisciplinary Program) - Remote w/EDRP",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/894357100",
+      "salary": "52727",
+      "posted": "2026-11-25",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 52727.0,
+      "salary_hourly": 25.35
     },
     {
       "title": "Physician - Diagnostic Radiologist",

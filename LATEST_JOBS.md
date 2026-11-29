@@ -1,6 +1,6 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-11-28T20%3A45%3A05Z-blue?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-11-29T08%3A34%3A30Z-blue?style=flat-square)
 ![Jobs](https://img.shields.io/badge/Jobs_Found-73-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
@@ -8,7 +8,7 @@
 
 ---
 
-## Latest Jobs - November 28, 2026
+## Latest Jobs - November 29, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
@@ -16,10 +16,10 @@
 | Medical Records Technician (Coder Inpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 45409 | 2026-11-27 | [Apply](https://www.usajobs.gov:443/job/894412000) |
 | Supervisory Health System Specialist (Health System Specialist to Regional Operations Officer) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-11-27 | [Apply](https://www.usajobs.gov:443/job/894379300) |
 | Medical Records Technician (Cancer Registrar) - Coordinator | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-11-27 | [Apply](https://www.usajobs.gov:443/job/894416600) |
-| Business Opportunity Specialist (Certification) | Small Business Administration | Anywhere in the U.S. (remote job) | Not listed | 76463 | 2026-11-27 | [Apply](https://www.usajobs.gov:443/job/894410400) |
 | Government Information Specialist | Cybersecurity and Infrastructure Security Agency | Location Negotiable After Selection | Not listed | 121785 | 2026-11-25 | [Apply](https://www.usajobs.gov:443/job/894261000) |
 | Supervisory Health System Specialist | Veterans Health Administration | Location Negotiable After Selection | Not listed | 147945 | 2026-11-25 | [Apply](https://www.usajobs.gov:443/job/894308400) |
 | Supervisory Health System Specialist - VISN Compliance and Business Integrity Officer | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-11-25 | [Apply](https://www.usajobs.gov:443/job/894270500) |
+| Marriage and Family Therapist (Behavioral Health Interdisciplinary Program) - Remote w/EDRP | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 52727 | 2026-11-25 | [Apply](https://www.usajobs.gov:443/job/894357100) |
 | Physician - Diagnostic Radiologist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 350000 | 2026-11-24 | [Apply](https://www.usajobs.gov:443/job/894111500) |
 | Medical Records Technician Coder-Inpatient | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 36409 | 2026-11-24 | [Apply](https://www.usajobs.gov:443/job/894193900) |
 | Medical Records Technician Coder - Outpatient | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 36409 | 2026-11-24 | [Apply](https://www.usajobs.gov:443/job/894159000) |
@@ -41,7 +41,7 @@
 |--------|-------|
 | Total jobs found | 73 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-11-28T20:45:05Z |
+| Last updated | 2026-11-29T08:34:30Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-11-28T20:45:05Z_
+_Auto-generated legacy snapshot. Last run: 2026-11-29T08:34:30Z_
