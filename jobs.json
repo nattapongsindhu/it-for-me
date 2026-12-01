@@ -1,9 +1,93 @@
 {
-  "updated": "2026-12-01T03:34:39Z",
+  "updated": "2026-12-01T17:14:22Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 80,
+  "count": 76,
   "jobs": [
+    {
+      "title": "Supervisory IT Specialist (INFOSEC)",
+      "company": "Deputy Assistant Secretary for Information and Technology",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894669500",
+      "salary": "126384",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 126384.0,
+      "salary_hourly": 60.76
+    },
+    {
+      "title": "IT Specialist (Artificial Intelligence)",
+      "company": "Deputy Assistant Secretary for Information and Technology",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894577000",
+      "salary": "147945",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 147945.0,
+      "salary_hourly": 71.13
+    },
+    {
+      "title": "Registered Nurse - Chief Sterile Processing Service Officer",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894662900",
+      "salary": "195355",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 195355.0,
+      "salary_hourly": 93.92
+    },
+    {
+      "title": "HSA 2.4 Health System Specialist- Executive Assistant",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894679500",
+      "salary": "125776",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Division Director",
+      "company": "Centers for Medicare & Medicaid Services",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894624700",
+      "salary": "169279",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 169279.0,
+      "salary_hourly": 81.38
+    },
+    {
+      "title": "Executive Director Performance Management and Data Operations",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894605700",
+      "salary": "151661",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 151661.0,
+      "salary_hourly": 72.91
+    },
+    {
+      "title": "Registered Nurse (Sterile Processing Officer (SPO)) in HSA 2.4",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/894704000",
+      "salary": "190317",
+      "posted": "2026-12-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 190317.0,
+      "salary_hourly": 91.5
+    },
     {
       "title": "IT Specialist (AI)",
       "company": "Deputy Assistant Secretary for Information and Technology",
@@ -57,36 +141,36 @@
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
       "url": "https://www.usajobs.gov:443/job/894589700",
-      "salary": "89508",
+      "salary": "106437",
       "posted": "2026-11-30",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 89508.0,
-      "salary_hourly": 43.03
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
     },
     {
       "title": "Health System Specialist - Integrated Clinical Communities for HSA 2.4",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
       "url": "https://www.usajobs.gov:443/job/894543300",
-      "salary": "89508",
+      "salary": "106437",
       "posted": "2026-11-30",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 89508.0,
-      "salary_hourly": 43.03
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
     },
     {
       "title": "Health System Specialist - Access Care Coordinator for HSA 2.4",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
       "url": "https://www.usajobs.gov:443/job/894552000",
-      "salary": "89508",
+      "salary": "106437",
       "posted": "2026-11-30",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 89508.0,
-      "salary_hourly": 43.03
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
     },
     {
       "title": "Health System Specialist - Integrity and Compliance Specialist",
@@ -99,18 +183,6 @@
       "type": "",
       "salary_annual": 106437.0,
       "salary_hourly": 51.17
-    },
-    {
-      "title": "Data Scientist (Direct Hire) - TERM",
-      "company": "Small Business Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894467900",
-      "salary": "107446",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 107446.0,
-      "salary_hourly": 51.66
     },
     {
       "title": "Supervisory Training Specialist",
@@ -147,18 +219,6 @@
       "type": "",
       "salary_annual": 74678.0,
       "salary_hourly": 35.9
-    },
-    {
-      "title": "Lead MSA",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894605600",
-      "salary": "65237",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 65237.0,
-      "salary_hourly": 31.36
     },
     {
       "title": "Supervisory Financial Manager",
@@ -281,18 +341,6 @@
       "salary_hourly": 51.66
     },
     {
-      "title": "Supervisory Health System Specialist (Access Operations Director)",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894222200",
-      "salary": "125776",
-      "posted": "2026-11-24",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Health System Specialist (Executive Assistant to Regional Nursing Officer)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -315,18 +363,6 @@
       "type": "",
       "salary_annual": 125776.0,
       "salary_hourly": 60.47
-    },
-    {
-      "title": "Medical Records Technician (Coder In Patient/ Out Patient )",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894222900",
-      "salary": "36409",
-      "posted": "2026-11-24",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 36409.0,
-      "salary_hourly": 17.5
     },
     {
       "title": "Medical Records Technician (Coder- Outpatient and Inpatient)",
@@ -377,18 +413,6 @@
       "salary_hourly": 71.13
     },
     {
-      "title": "Medical Records Technician (CDIS-Inpatient)",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/893858600",
-      "salary": "61722",
-      "posted": "2026-11-20",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 61722.0,
-      "salary_hourly": 29.67
-    },
-    {
       "title": "Supervisory Health System Specialist (Corporate Compliance Chief)",
       "company": "Veterans Health Administration",
       "location": "Los Angeles, California",
@@ -399,30 +423,6 @@
       "type": "",
       "salary_annual": 146632.0,
       "salary_hourly": 70.5
-    },
-    {
-      "title": "Biomedical Engineering Support Specialist",
-      "company": "Veterans Health Administration",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/893845500",
-      "salary": "131099",
-      "posted": "2026-11-20",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 131099.0,
-      "salary_hourly": 63.03
-    },
-    {
-      "title": "Supervisory Health Insurance Specialist",
-      "company": "Centers for Medicare & Medicaid Services",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/893756000",
-      "salary": "107446",
-      "posted": "2026-11-20",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 107446.0,
-      "salary_hourly": 51.66
     },
     {
       "title": "IT Cybersecurity Specialist",
@@ -447,18 +447,6 @@
       "type": "",
       "salary_annual": 107446.0,
       "salary_hourly": 51.66
-    },
-    {
-      "title": "Medical Records Technician-Clinical Documentation Improvement Specialist Outpatient",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/893675800",
-      "salary": "61722",
-      "posted": "2026-11-19",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 61722.0,
-      "salary_hourly": 29.67
     },
     {
       "title": "IT PROGRAM MANAGER",
@@ -509,18 +497,6 @@
       "salary_hourly": 60.47
     },
     {
-      "title": "Medical Records Technician (Coder-Outpatient and Inpatient)",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/893589100",
-      "salary": "54370",
-      "posted": "2026-11-18",
-      "source": "USAJobs",
-      "type": "8:00AM - 4:30PM PST",
-      "salary_annual": 54370.0,
-      "salary_hourly": 26.14
-    },
-    {
       "title": "Supervisory IT Specialist (SI)",
       "company": "Treasury, Departmental Offices",
       "location": "Location Negotiable After Selection",
@@ -531,18 +507,6 @@
       "type": "",
       "salary_annual": 147945.0,
       "salary_hourly": 71.13
-    },
-    {
-      "title": "IT Specialist (Payroll & Human Capital Data Analysis)",
-      "company": "Offices, Boards and Divisions",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/892508100",
-      "salary": "121785",
-      "posted": "2026-11-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 121785.0,
-      "salary_hourly": 58.55
     },
     {
       "title": "SI Software Engineer",
@@ -569,18 +533,6 @@
       "salary_hourly": 18.65
     },
     {
-      "title": "National Senior Director Quality and Patient Safety-Policy",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/892796300",
-      "salary": "145000",
-      "posted": "2026-11-13",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 145000.0,
-      "salary_hourly": 69.71
-    },
-    {
       "title": "Physician- Diagnostic Radiologist",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -591,18 +543,6 @@
       "type": "",
       "salary_annual": 350000.0,
       "salary_hourly": 168.27
-    },
-    {
-      "title": "Medical Records Technician (CDIS Outpatient)",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/892340800",
-      "salary": "61722",
-      "posted": "2026-11-09",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 61722.0,
-      "salary_hourly": 29.67
     },
     {
       "title": "Emergency Management / Intelligence / Security / Communications Specialist",
@@ -737,18 +677,6 @@
       "salary_hourly": 1.0
     },
     {
-      "title": "Physician- Gastroenterology",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/888981000",
-      "salary": "300000",
-      "posted": "2026-10-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 300000.0,
-      "salary_hourly": 144.23
-    },
-    {
       "title": "Health Technician (Ophthalmology)",
       "company": "Veterans Health Administration",
       "location": "Los Angeles, California",
@@ -759,6 +687,18 @@
       "type": "",
       "salary_annual": 55678.0,
       "salary_hourly": 26.77
+    },
+    {
+      "title": "Semester of Service Student Volunteer",
+      "company": "U.S. Marshals Service",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/888908900",
+      "salary": "0",
+      "posted": "2026-10-15",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": null,
+      "salary_hourly": null
     },
     {
       "title": "Deputy Chief, IHSC Special Operations Unit (O-6 Billet) Supervisory",
@@ -905,18 +845,6 @@
       "salary_hourly": 43.03
     },
     {
-      "title": "Physician-Outpatient (Radiolgist-Remote) w/EDRP",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/877913700",
-      "salary": "300000",
-      "posted": "2026-07-24",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 300000.0,
-      "salary_hourly": 144.23
-    },
-    {
       "title": "Radiologist-Remote",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -963,6 +891,30 @@
       "type": "",
       "salary_annual": 52727.0,
       "salary_hourly": 25.35
+    },
+    {
+      "title": "Electronic Engineer",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/852987000",
+      "salary": "63795",
+      "posted": "2025-12-22",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 63795.0,
+      "salary_hourly": 30.67
+    },
+    {
+      "title": "Economist",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/853032300",
+      "salary": "74678",
+      "posted": "2025-12-22",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 74678.0,
+      "salary_hourly": 35.9
     }
   ]
 }
