@@ -1,8 +1,9 @@
 {
-  "updated": "2026-11-30T09:43:15Z",
-  "count": 3,
+  "updated": "2026-12-01T03:34:44Z",
+  "count": 5,
   "sources": [
-    "Cedars-Sinai"
+    "Cedars-Sinai",
+    "Kaiser Permanente"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
@@ -53,6 +54,38 @@
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: imaging"
+    },
+    {
+      "title": "Desktop",
+      "company": "Kaiser Permanente",
+      "hospital_name": "Kaiser Permanente",
+      "location": "Support Associate Los Angeles, CA",
+      "url": "https://www.kaiserpermanentejobs.org/job/los-angeles/desktop-support-associate/641/104010787264",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::kaiser permanente::https://www.kaiserpermanentejobs.org/job/los-angeles/desktop-support-associate/641/104010787264",
+      "track_slug": "hospital-careers",
+      "type": "Onsite, Regular, Full-time",
+      "match_reason": "Kaiser direct match: desktop"
+    },
+    {
+      "title": "Systems Administrator IV",
+      "company": "Kaiser Permanente",
+      "hospital_name": "Kaiser Permanente",
+      "location": "Health Systems - Epic Revenue Cycle Pasadena, CA",
+      "url": "https://www.kaiserpermanentejobs.org/job/pasadena/systems-administrator-iv-health-systems-epic-revenue-cycle/641/103989033984",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::kaiser permanente::https://www.kaiserpermanentejobs.org/job/pasadena/systems-administrator-iv-health-systems-epic-revenue-cycle/641/103989033984",
+      "track_slug": "hospital-careers",
+      "type": "Flexible, Regular, Full-time",
+      "match_reason": "Kaiser direct match: epic, systems administrator"
     }
   ]
 }
