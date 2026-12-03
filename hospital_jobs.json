@@ -1,12 +1,28 @@
 {
-  "updated": "2026-12-02T22:36:30Z",
-  "count": 3,
+  "updated": "2026-12-03T15:38:40Z",
+  "count": 4,
   "sources": [
     "Cedars-Sinai",
     "Kaiser Permanente"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
+    {
+      "title": "CT Technologist II - 12-Hour Night Shift - $7500 Hiring Incentive! Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22593",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/ct-technologist-ii-12-hour-night-shift-7500-hiring-incentive/252/104104409296",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/ct-technologist-ii-12-hour-night-shift-7500-hiring-incentive/252/104104409296",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: imaging, technologist"
+    },
     {
       "title": "Clinical Exercise Physiologist - Per Diem - 8-Hour Day Shift Cedars-Sinai Medical Center Beverly Hills, CA Imaging Req ID: 22557",
       "company": "Cedars-Sinai",
