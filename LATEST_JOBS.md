@@ -1,6 +1,6 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-04T01%3A55%3A05Z-blue?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-04T21%3A22%3A39Z-blue?style=flat-square)
 ![Jobs](https://img.shields.io/badge/Jobs_Found-88-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
@@ -12,26 +12,26 @@
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
+| Supvervisory Medical Records Technician (Coder) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 67970 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895352200) |
+| Medical Records Technician (Coder) Outpatient | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 36409 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895326100) |
+| Supervisory Medical Records Technician (Coder) - Outpatient and Inpatient | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 67970 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895262400) |
+| Medical Records Technician  - Auditor (Outpatient and Inpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895328100) |
+| Electronics Security Specialist | DHS Headquarters | Multiple Locations | Not listed | 98729 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/894772800) |
+| Health System Specialist-System Redesign Program Manager | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895321700) |
+| Health System Specialist (EA to HSA 1.3 RMO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895260600) |
+| Management and Program Analyst | Department of Energy Headquarters | Multiple Locations | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895278500) |
+| Human Resources Specialist (Classification) | Bureau of Indian Education | Location Negotiable After Selection | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895356000) |
+| Supervisory Human Resources Specialist | National Institutes of Health | Location Negotiable After Selection | Not listed | 125776 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/894930400) |
+| Medical Support Assistant (Advanced) | Veterans Health Administration | Los Angeles, California | Not listed | 56247 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895393400) |
+| Nursing Assistant | Veterans Health Administration | Los Angeles, California | Not listed | 42947 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895112700) |
+| Nursing Assistant (Float Pool - Intermittent) | Veterans Health Administration | Los Angeles, California | Not listed | 42947 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895115600) |
+| Registered Nurse - Utilization Management | Veterans Health Administration | Los Angeles, California | Not listed | 111502 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895237900) |
+| Assistant Chief Financial Officer | Veterans Health Administration | Multiple Locations | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/894703000) |
+| Social Worker - VISN Mental Health Lead | Veterans Health Administration | Location Negotiable After Selection | Not listed | 153114 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895301000) |
 | IT Specialist (Sysanalys) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 106437 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/894846300) |
-| Information Technology Specialist (Security) | Administrative Office of the U.S. Courts | Anywhere in the U.S. (remote job) | Not listed | 89508 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895029400) |
 | Health System Specialist (EA to RNO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895088700) |
 | Health System Specialist (EA to RQO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895159500) |
 | Supervisory Health System Specialist (Access Operations Director) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895087900) |
-| Grants Management Specialist | Library of Congress | Anywhere in the U.S. (remote job) | Flexitime,Compflex, Maxiflex | 85447 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895121600) |
-| Refugee Officer | Citizenship and Immigration Services | Multiple Locations | Not listed | 90925 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895123400) |
-| Emergency Management Specialist (Mitigation) | Federal Emergency Management Agency | Location Negotiable After Selection | Not listed | 74678 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895214300) |
-| Director for Market Risk, NB-0570-VII | Office of the Comptroller of the Currency | Multiple Locations | Not listed | 138791 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895033100) |
-| Human Resources Specialist | Offices, Boards and Divisions | Multiple Locations | Not listed | 121785 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895012300) |
-| Maintenance and Repair Specialist  | Federal Acquisition Service | Multiple Locations | Not listed | 89508 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895121000) |
-| Supervisory Health Care Education Specialist | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895218500) |
-| Supervisory Health Insurance Specialist | Centers for Medicare & Medicaid Services | Location Negotiable After Selection | Not listed | 169279 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/894851000) |
-| Health Science Specialist | Veterans Health Administration | Location Negotiable After Selection | Not listed | 106437 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/894931700) |
-| Registered Nurse - Regional Quality Officer (RQO) | Veterans Health Administration | Location Negotiable After Selection | Monday - Friday; 07:30am - 04:00pm | 195355 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895093800) |
-| Nurse - HSA Quality/Performance Management in HSA 2.4 | Veterans Health Administration | Location Negotiable After Selection | Not listed | 190317 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895107200) |
-| Psychology Program Manager | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 159042 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895061600) |
-| Supervisory Information Technology Specialist | Forest Service | Location Negotiable After Selection | Not listed | 125776 | 2026-12-02 | [Apply](https://www.usajobs.gov:443/job/894970200) |
-| Physician - Urology | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 124308 | 2026-12-02 | [Apply](https://www.usajobs.gov:443/job/894976000) |
-| Human Resources Officer (HRO) - Temporary Promotion (NTE 1 Year) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 147945 | 2026-12-02 | [Apply](https://www.usajobs.gov:443/job/894913200) |
 
 ---
 
@@ -41,7 +41,7 @@
 |--------|-------|
 | Total jobs found | 88 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-04T01:55:05Z |
+| Last updated | 2026-12-04T21:22:39Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-04T01:55:05Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-04T21:22:39Z_
