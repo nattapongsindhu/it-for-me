@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T15:38:40Z",
-  "count": 4,
+  "updated": "2026-12-04T01:55:06Z",
+  "count": 5,
   "sources": [
     "Cedars-Sinai",
     "Kaiser Permanente"
@@ -35,6 +35,22 @@
       "posted": "",
       "source": "Hospital_Direct",
       "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/beverly-hills/clinical-exercise-physiologist-per-diem-8-hour-day-shift/252/104056664480",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: imaging"
+    },
+    {
+      "title": "Imaging Team Leader - Breast Services - 8-Hour Day Shift Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22607",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/imaging-team-leader-breast-services-8-hour-day-shift/252/104142079440",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/imaging-team-leader-breast-services-8-hour-day-shift/252/104142079440",
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: imaging"

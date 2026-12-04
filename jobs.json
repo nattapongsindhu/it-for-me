@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T15:38:37Z",
+  "updated": "2026-12-04T01:55:05Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 83,
+  "count": 88,
   "jobs": [
     {
       "title": "IT Specialist (Sysanalys)",
@@ -41,6 +41,18 @@
       "salary_hourly": 60.47
     },
     {
+      "title": "Health System Specialist (EA to RQO)",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895159500",
+      "salary": "125776",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
       "title": "Supervisory Health System Specialist (Access Operations Director)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -51,6 +63,42 @@
       "type": "",
       "salary_annual": 125776.0,
       "salary_hourly": 60.47
+    },
+    {
+      "title": "Grants Management Specialist",
+      "company": "Library of Congress",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/895121600",
+      "salary": "85447",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "Flexitime,Compflex, Maxiflex",
+      "salary_annual": 85447.0,
+      "salary_hourly": 41.08
+    },
+    {
+      "title": "Refugee Officer",
+      "company": "Citizenship and Immigration Services",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/895123400",
+      "salary": "90925",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 90925.0,
+      "salary_hourly": 43.71
+    },
+    {
+      "title": "Emergency Management Specialist (Mitigation)",
+      "company": "Federal Emergency Management Agency",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895214300",
+      "salary": "74678",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 74678.0,
+      "salary_hourly": 35.9
     },
     {
       "title": "Director for Market Risk, NB-0570-VII",
@@ -77,6 +125,30 @@
       "salary_hourly": 58.55
     },
     {
+      "title": "Maintenance and Repair Specialist ",
+      "company": "Federal Acquisition Service",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/895121000",
+      "salary": "89508",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 89508.0,
+      "salary_hourly": 43.03
+    },
+    {
+      "title": "Supervisory Health Care Education Specialist",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895218500",
+      "salary": "125776",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
       "title": "Supervisory Health Insurance Specialist",
       "company": "Centers for Medicare & Medicaid Services",
       "location": "Location Negotiable After Selection",
@@ -99,6 +171,30 @@
       "type": "",
       "salary_annual": 106437.0,
       "salary_hourly": 51.17
+    },
+    {
+      "title": "Registered Nurse - Regional Quality Officer (RQO)",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895093800",
+      "salary": "195355",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "Monday - Friday; 07:30am - 04:00pm",
+      "salary_annual": 195355.0,
+      "salary_hourly": 93.92
+    },
+    {
+      "title": "Nurse - HSA Quality/Performance Management in HSA 2.4",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895107200",
+      "salary": "190317",
+      "posted": "2026-12-03",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 190317.0,
+      "salary_hourly": 91.5
     },
     {
       "title": "Psychology Program Manager",
@@ -641,18 +737,6 @@
       "salary_hourly": null
     },
     {
-      "title": "Medical Advisor",
-      "company": "Offices, Boards and Divisions",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/891739400",
-      "salary": "169279",
-      "posted": "2026-11-06",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 169279.0,
-      "salary_hourly": 81.38
-    },
-    {
       "title": "Physician-Remote Diagnostic Radiologist (Recruitment/Relocation Authorized)",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -711,18 +795,6 @@
       "type": "",
       "salary_annual": null,
       "salary_hourly": null
-    },
-    {
-      "title": "FINANCIAL MANAGEMENT SPECIALIST",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/888514800",
-      "salary": "50460",
-      "posted": "2026-10-13",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
     },
     {
       "title": "Deputy Chief, IHSC Special Operations Unit (O-6 Billet) Supervisory",
@@ -927,18 +999,6 @@
       "type": "",
       "salary_annual": 22584.0,
       "salary_hourly": 10.86
-    },
-    {
-      "title": "Public Notice for Engineering Technician (Direct Hire)",
-      "company": "Federal Aviation Administration",
-      "location": "May be filled in various FAA duty locations",
-      "url": "https://www.usajobs.gov:443/job/858693800",
-      "salary": "46830",
-      "posted": "2026-02-24",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 46830.0,
-      "salary_hourly": 22.51
     },
     {
       "title": "Immigration Judge",
