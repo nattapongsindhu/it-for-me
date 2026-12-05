@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T21:22:39Z",
+  "updated": "2026-12-05T08:55:37Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 88,
+  "count": 84,
   "jobs": [
     {
       "title": "Supvervisory Medical Records Technician (Coder)",
@@ -101,6 +101,18 @@
       "salary_hourly": 51.17
     },
     {
+      "title": "Supervisory Health System Specialist- Chief of Market Planning and Analysis",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895425100",
+      "salary": "147945",
+      "posted": "2026-12-04",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 147945.0,
+      "salary_hourly": 71.13
+    },
+    {
       "title": "Human Resources Specialist (Classification)",
       "company": "Bureau of Indian Education",
       "location": "Location Negotiable After Selection",
@@ -197,6 +209,18 @@
       "salary_hourly": 73.61
     },
     {
+      "title": "Assistant Director",
+      "company": "Securities and Exchange Commission",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/895313800",
+      "salary": "171304",
+      "posted": "2026-12-04",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 171304.0,
+      "salary_hourly": 82.36
+    },
+    {
       "title": "IT Specialist (Sysanalys)",
       "company": "Deputy Assistant Secretary for Information and Technology",
       "location": "Location Negotiable After Selection",
@@ -257,18 +281,6 @@
       "salary_hourly": 43.71
     },
     {
-      "title": "Emergency Management Specialist (Mitigation)",
-      "company": "Federal Emergency Management Agency",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895214300",
-      "salary": "74678",
-      "posted": "2026-12-03",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 74678.0,
-      "salary_hourly": 35.9
-    },
-    {
       "title": "Director for Market Risk, NB-0570-VII",
       "company": "Office of the Comptroller of the Currency",
       "location": "Multiple Locations",
@@ -279,18 +291,6 @@
       "type": "",
       "salary_annual": 138791.0,
       "salary_hourly": 66.73
-    },
-    {
-      "title": "Human Resources Specialist",
-      "company": "Offices, Boards and Divisions",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/895012300",
-      "salary": "121785",
-      "posted": "2026-12-03",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 121785.0,
-      "salary_hourly": 58.55
     },
     {
       "title": "Maintenance and Repair Specialist ",
@@ -569,66 +569,6 @@
       "salary_hourly": 91.5
     },
     {
-      "title": "IT Specialist (AI)",
-      "company": "Deputy Assistant Secretary for Information and Technology",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894206300",
-      "salary": "125776",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
-      "title": "Supervisory IT Program Manager",
-      "company": "Deputy Assistant Secretary for Information and Technology",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894483000",
-      "salary": "147945",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 147945.0,
-      "salary_hourly": 71.13
-    },
-    {
-      "title": "Health System Specialist - HSA 2.4 Compliance and Business Integrity Specialist",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894589700",
-      "salary": "106437",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
-      "title": "Health System Specialist - Integrated Clinical Communities for HSA 2.4",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894543300",
-      "salary": "106437",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
-      "title": "Health System Specialist - Access Care Coordinator for HSA 2.4",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894552000",
-      "salary": "106437",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
       "title": "Health Insurance Spcialist",
       "company": "Centers for Medicare & Medicaid Services",
       "location": "Multiple Locations",
@@ -639,18 +579,6 @@
       "type": "",
       "salary_annual": 107446.0,
       "salary_hourly": 51.66
-    },
-    {
-      "title": "Contract Specialist",
-      "company": "Executive Director, Office of Acquisition, Logistics and Construction",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/894044400",
-      "salary": "74678",
-      "posted": "2026-11-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 74678.0,
-      "salary_hourly": 35.9
     },
     {
       "title": "Supervisory Health System Specialist (Health System Specialist to Regional Operations Officer)",
@@ -665,16 +593,16 @@
       "salary_hourly": 60.47
     },
     {
-      "title": "Government Information Specialist",
-      "company": "Cybersecurity and Infrastructure Security Agency",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/894261000",
-      "salary": "121785",
-      "posted": "2026-11-25",
+      "title": "Supervisory Medical Records Technician (Coder)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/894458100",
+      "salary": "73236",
+      "posted": "2026-11-27",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 121785.0,
-      "salary_hourly": 58.55
+      "salary_annual": 73236.0,
+      "salary_hourly": 35.21
     },
     {
       "title": "Physician - Diagnostic Radiologist",
@@ -1001,6 +929,18 @@
       "salary_hourly": 43.03
     },
     {
+      "title": "Physician (Diagnostic-Radiologist) - Neuroradiology",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/881409800",
+      "salary": "385000",
+      "posted": "2026-08-20",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 385000.0,
+      "salary_hourly": 185.1
+    },
+    {
       "title": "Information Technology",
       "company": "Department of the Air Force Headquarters",
       "location": "Location Negotiable After Selection",
@@ -1059,6 +999,18 @@
       "type": "",
       "salary_annual": 74678.0,
       "salary_hourly": 35.9
+    },
+    {
+      "title": "Mathematical Statistics Series",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/852879600",
+      "salary": "63795",
+      "posted": "2025-12-22",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 63795.0,
+      "salary_hourly": 30.67
     }
   ]
 }

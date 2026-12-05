@@ -1,14 +1,14 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-04T21%3A22%3A39Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-88-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-05T08%3A55%3A37Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-84-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 04, 2026
+## Latest Jobs - December 05, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
@@ -20,6 +20,7 @@
 | Health System Specialist-System Redesign Program Manager | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895321700) |
 | Health System Specialist (EA to HSA 1.3 RMO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895260600) |
 | Management and Program Analyst | Department of Energy Headquarters | Multiple Locations | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895278500) |
+| Supervisory Health System Specialist- Chief of Market Planning and Analysis | Veterans Health Administration | Location Negotiable After Selection | Not listed | 147945 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895425100) |
 | Human Resources Specialist (Classification) | Bureau of Indian Education | Location Negotiable After Selection | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895356000) |
 | Supervisory Human Resources Specialist | National Institutes of Health | Location Negotiable After Selection | Not listed | 125776 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/894930400) |
 | Medical Support Assistant (Advanced) | Veterans Health Administration | Los Angeles, California | Not listed | 56247 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895393400) |
@@ -28,10 +29,9 @@
 | Registered Nurse - Utilization Management | Veterans Health Administration | Los Angeles, California | Not listed | 111502 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895237900) |
 | Assistant Chief Financial Officer | Veterans Health Administration | Multiple Locations | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/894703000) |
 | Social Worker - VISN Mental Health Lead | Veterans Health Administration | Location Negotiable After Selection | Not listed | 153114 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895301000) |
+| Assistant Director | Securities and Exchange Commission | Multiple Locations | Not listed | 171304 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895313800) |
 | IT Specialist (Sysanalys) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 106437 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/894846300) |
 | Health System Specialist (EA to RNO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895088700) |
-| Health System Specialist (EA to RQO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895159500) |
-| Supervisory Health System Specialist (Access Operations Director) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895087900) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 88 |
+| Total jobs found | 84 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-04T21:22:39Z |
+| Last updated | 2026-12-05T08:55:37Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 88 jobs
+- USAJobs: 84 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-04T21:22:39Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-05T08:55:37Z_

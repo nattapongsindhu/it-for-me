@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T21:22:42Z",
-  "count": 4,
+  "updated": "2026-12-05T08:55:39Z",
+  "count": 6,
   "sources": [
     "Cedars-Sinai",
     "Kaiser Permanente"
@@ -54,6 +54,38 @@
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: epic"
+    },
+    {
+      "title": "Material Inventory Coordinator - Imaging - 8-Hour Evening Shift Cedars-Sinai Medical Center Los Angeles, CA Supply Chain / Procurement Req ID: 22575",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/material-inventory-coordinator-imaging-8-hour-evening-shift/252/104193975936",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/material-inventory-coordinator-imaging-8-hour-evening-shift/252/104193975936",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: imaging"
+    },
+    {
+      "title": "Radiologic Intervention Technologist - Ambulatory Interventional Procedure Center - 8-Hour Days **$5k SIGN ON BONUS** Cedars-Sinai Medical Care Foundation Beverly Hills, CA Imaging Req ID: 22634",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/beverly-hills/radiologic-intervention-technologist-ambulatory-interventional-procedure-center-8-hour-days-5k-sign/252/104180670464",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/beverly-hills/radiologic-intervention-technologist-ambulatory-interventional-procedure-center-8-hour-days-5k-sign/252/104180670464",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: imaging, technologist"
     },
     {
       "title": "Systems Administrator IV",
