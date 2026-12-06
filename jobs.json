@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T21:08:47Z",
+  "updated": "2026-12-06T08:41:38Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 84,
+  "count": 83,
   "jobs": [
     {
       "title": "Supvervisory Medical Records Technician (Coder)",
@@ -543,18 +543,6 @@
       "type": "",
       "salary_annual": 151661.0,
       "salary_hourly": 72.91
-    },
-    {
-      "title": "Nurse",
-      "company": "Veterans Health Administration",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/894988300",
-      "salary": "90925",
-      "posted": "2026-12-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 90925.0,
-      "salary_hourly": 43.71
     },
     {
       "title": "Registered Nurse (Sterile Processing Officer (SPO)) in HSA 2.4",

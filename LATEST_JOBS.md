@@ -1,14 +1,14 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-05T21%3A08%3A47Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-84-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-06T08%3A41%3A38Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-83-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 05, 2026
+## Latest Jobs - December 06, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 84 |
+| Total jobs found | 83 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-05T21:08:47Z |
+| Last updated | 2026-12-06T08:41:38Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 84 jobs
+- USAJobs: 83 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-05T21:08:47Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-06T08:41:38Z_
