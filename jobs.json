@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-06T21:05:41Z",
+  "updated": "2026-12-07T09:41:03Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 83,
+  "count": 87,
   "jobs": [
+    {
+      "title": "Supervisory Social Science Program Specialist",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/895188500",
+      "salary": "89508",
+      "posted": "2026-12-07",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 89508.0,
+      "salary_hourly": 43.03
+    },
+    {
+      "title": "Human Resources Specialist (Employee Benefits)",
+      "company": "National Institutes of Health",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895213700",
+      "salary": "74678",
+      "posted": "2026-12-07",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 74678.0,
+      "salary_hourly": 35.9
+    },
+    {
+      "title": "Lead Health Insurance Specialist",
+      "company": "Centers for Medicare & Medicaid Services",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/895256300",
+      "salary": "107446",
+      "posted": "2026-12-07",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 107446.0,
+      "salary_hourly": 51.66
+    },
     {
       "title": "Supvervisory Medical Records Technician (Coder)",
       "company": "Veterans Health Administration",
@@ -581,18 +617,6 @@
       "salary_hourly": 60.47
     },
     {
-      "title": "Supervisory Medical Records Technician (Coder)",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894458100",
-      "salary": "73236",
-      "posted": "2026-11-27",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 73236.0,
-      "salary_hourly": 35.21
-    },
-    {
       "title": "Physician - Diagnostic Radiologist",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -687,6 +711,18 @@
       "type": "",
       "salary_annual": null,
       "salary_hourly": null
+    },
+    {
+      "title": "Deputy Program Manager",
+      "company": "Department of Homeland Security Headquarters",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/892209300",
+      "salary": "125776",
+      "posted": "2026-11-05",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
     },
     {
       "title": "Physician-Remote Diagnostic Radiologist (Recruitment/Relocation Authorized)",
@@ -867,6 +903,18 @@
       "type": "",
       "salary_annual": 2080.0,
       "salary_hourly": 1.0
+    },
+    {
+      "title": "COMPUTER ENGINEER",
+      "company": "Air Force Civilian Career Training",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/887326500",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
     },
     {
       "title": "IT Specialist",

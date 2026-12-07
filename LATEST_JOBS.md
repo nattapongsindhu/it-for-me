@@ -1,17 +1,20 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-06T21%3A05%3A41Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-83-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-07T09%3A41%3A03Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-87-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 06, 2026
+## Latest Jobs - December 07, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
+| Supervisory Social Science Program Specialist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 89508 | 2026-12-07 | [Apply](https://www.usajobs.gov:443/job/895188500) |
+| Human Resources Specialist (Employee Benefits) | National Institutes of Health | Location Negotiable After Selection | Not listed | 74678 | 2026-12-07 | [Apply](https://www.usajobs.gov:443/job/895213700) |
+| Lead Health Insurance Specialist | Centers for Medicare & Medicaid Services | Multiple Locations | Not listed | 107446 | 2026-12-07 | [Apply](https://www.usajobs.gov:443/job/895256300) |
 | Supvervisory Medical Records Technician (Coder) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 67970 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895352200) |
 | Medical Records Technician (Coder) Outpatient | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 36409 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895326100) |
 | Supervisory Medical Records Technician (Coder) - Outpatient and Inpatient | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 67970 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895262400) |
@@ -29,9 +32,6 @@
 | Registered Nurse - Utilization Management | Veterans Health Administration | Los Angeles, California | Not listed | 111502 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895237900) |
 | Assistant Chief Financial Officer | Veterans Health Administration | Multiple Locations | Not listed | 106437 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/894703000) |
 | Social Worker - VISN Mental Health Lead | Veterans Health Administration | Location Negotiable After Selection | Not listed | 153114 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895301000) |
-| Assistant Director | Securities and Exchange Commission | Multiple Locations | Not listed | 171304 | 2026-12-04 | [Apply](https://www.usajobs.gov:443/job/895313800) |
-| IT Specialist (Sysanalys) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 106437 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/894846300) |
-| Health System Specialist (EA to RNO) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-03 | [Apply](https://www.usajobs.gov:443/job/895088700) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 83 |
+| Total jobs found | 87 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-06T21:05:41Z |
+| Last updated | 2026-12-07T09:41:03Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 83 jobs
+- USAJobs: 87 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-06T21:05:41Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-07T09:41:03Z_
