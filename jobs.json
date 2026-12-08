@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-08T11:46:47Z",
+  "updated": "2026-12-08T23:55:16Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 86,
+  "count": 92,
   "jobs": [
+    {
+      "title": "Information Technology Specialist",
+      "company": "Deputy Assistant Secretary for Information and Technology",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895715200",
+      "salary": "106437",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
+    },
     {
       "title": "Supervisory Information Technology Specialist",
       "company": "Forest Service",
       "location": "Location Negotiable After Selection",
       "url": "https://www.usajobs.gov:443/job/895533700",
+      "salary": "90925",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 90925.0,
+      "salary_hourly": 43.71
+    },
+    {
+      "title": "Cybersecurity Advisor (Law Enforcement Liaison)",
+      "company": "Cybersecurity and Infrastructure Security Agency",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/895777900",
       "salary": "90925",
       "posted": "2026-12-08",
       "source": "USAJobs",
@@ -27,6 +51,30 @@
       "type": "",
       "salary_annual": 126384.0,
       "salary_hourly": 60.76
+    },
+    {
+      "title": "Management Analyst",
+      "company": "Veterans Benefits Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/895738100",
+      "salary": "63795",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 63795.0,
+      "salary_hourly": 30.67
+    },
+    {
+      "title": "Supervisory Resource Manager",
+      "company": "Cybersecurity and Infrastructure Security Agency",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895751200",
+      "salary": "169279",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 169279.0,
+      "salary_hourly": 81.38
     },
     {
       "title": "Student Volunteer (Intern)",
@@ -51,6 +99,102 @@
       "type": "",
       "salary_annual": 147945.0,
       "salary_hourly": 71.13
+    },
+    {
+      "title": "Supervisory Health System Specialist - Access Operations Director",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895678500",
+      "salary": "125776",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Chief Nurse (Community Care) Detail Not to Exceed 120 Days",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895842800",
+      "salary": "228000",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 228000.0,
+      "salary_hourly": 109.62
+    },
+    {
+      "title": "Contract Specialist",
+      "company": "Executive Director, Office of Acquisition, Logistics and Construction",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/895660800",
+      "salary": "50460",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
+    },
+    {
+      "title": "Supervisory Program Analyst (Immigration)",
+      "company": "Employment and Training Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/895656100",
+      "salary": "125776",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Field Medical Coordinator - Quality Improvement (O-4/O-5 Billet) Non-Supervisory",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895656900",
+      "salary": "1",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 2080.0,
+      "salary_hourly": 1.0
+    },
+    {
+      "title": "Field Medical Coordinator - Risk Manager (O-4/O-5 Billet) Non-Supervisory",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895657200",
+      "salary": "1",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 2080.0,
+      "salary_hourly": 1.0
+    },
+    {
+      "title": "Lead, Regional Program Manager (O-5 Billet) Supervisory",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895657400",
+      "salary": "1",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 2080.0,
+      "salary_hourly": 1.0
+    },
+    {
+      "title": "Registered Nurse-Quality and Education",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/895790500",
+      "salary": "147130",
+      "posted": "2026-12-08",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 147130.0,
+      "salary_hourly": 70.74
     },
     {
       "title": "Pharmacy Technician",
@@ -135,18 +279,6 @@
       "type": "12-16 hours per week",
       "salary_annual": null,
       "salary_hourly": null
-    },
-    {
-      "title": "Legal Administrative Specialist (Contact Representation)",
-      "company": "Veterans Benefits Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/895472500",
-      "salary": "34799",
-      "posted": "2026-12-07",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 34799.0,
-      "salary_hourly": 16.73
     },
     {
       "title": "HSA 2.4 - Emergency Management Specialist (HSA Emergency Management Officer/Coordinator)",
@@ -725,18 +857,6 @@
       "salary_hourly": 59.76
     },
     {
-      "title": "Supvy Detention & Deportation Officer-DFOD(Reemployed Annuitant & CTAP/ICTAP/RPL)(Term Appointment)",
-      "company": "Immigration and Customs Enforcement",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/890238200",
-      "salary": "152040",
-      "posted": "2026-10-26",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 152040.0,
-      "salary_hourly": 73.1
-    },
-    {
       "title": "Physician- Gastroenterology",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -845,18 +965,6 @@
       "salary_hourly": 1.0
     },
     {
-      "title": "Engineer (Palace Acquire Intern)",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887072300",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
       "title": "Compliance-Healthcare Risk Management Program Manager (O-5 Billet) Non-Supervisory",
       "company": "Immigration and Customs Enforcement",
       "location": "Location Negotiable After Selection",
@@ -879,42 +987,6 @@
       "type": "",
       "salary_annual": 2080.0,
       "salary_hourly": 1.0
-    },
-    {
-      "title": "COMPUTER ENGINEER",
-      "company": "Air Force Civilian Career Training",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/887326500",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Physical Scientist",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887071800",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Homeland Defender (Immigration Services Officer)",
-      "company": "Citizenship and Immigration Services",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/886877400",
-      "salary": "50925",
-      "posted": "2026-09-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50925.0,
-      "salary_hourly": 24.48
     },
     {
       "title": "IT Specialist",
