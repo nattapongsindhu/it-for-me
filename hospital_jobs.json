@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T23:55:18Z",
-  "count": 3,
+  "updated": "2026-12-09T12:34:43Z",
+  "count": 4,
   "sources": [
     "Cedars-Sinai",
     "Kaiser Permanente"
@@ -35,6 +35,22 @@
       "posted": "",
       "source": "Hospital_Direct",
       "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/imaging-team-leader-breast-services-8-hour-day-shift/252/104142079440",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: imaging"
+    },
+    {
+      "title": "Material Inventory Coordinator - Imaging - 8-Hour Evening Shift Cedars-Sinai Medical Center Los Angeles, CA Supply Chain / Procurement Req ID: 22575",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/material-inventory-coordinator-imaging-8-hour-evening-shift/252/104193975936",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/material-inventory-coordinator-imaging-8-hour-evening-shift/252/104193975936",
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: imaging"
