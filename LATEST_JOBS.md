@@ -1,37 +1,37 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-11T16%3A15%3A38Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-49-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-12T06%3A22%3A10Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-95-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 11, 2026
+## Latest Jobs - December 12, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
-| Supervisory Health System Specialist - Deputy Administrator | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 112556 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896170700) |
-| Medical Support Assistant (Advanced) - Genetic Counseling Assistant | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 45409 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896313300) |
-| Organics Compliance Officer Intern | Agricultural Marketing Service | Anywhere in the U.S. (remote job) | 8-30 Hours per week | 0 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/895760400) |
-| Medical Records Technician (Coder) Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896301800) |
-| Medical Records Technician (Coder)- Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 62392 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896249900) |
+| Aviation Safety Assistant  (Office Automation) | Federal Aviation Administration | FAA Nationwide-Selectee Remains in Current Duty Location | Not listed | 38791 | 2026-12-12 | [Apply](https://www.usajobs.gov:443/job/892604300) |
 | Medical Records Technician (Coder- Outpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 55882 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896292900) |
-| Director | Vet Customer Experience (VCE) | Anywhere in the U.S. (remote job) | Not listed | 126384 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896157600) |
-| VISN Chief Nursing Officer (CNO) RN | Veterans Health Administration | Location Negotiable After Selection | Not listed | 108848 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896164000) |
-| Medical Records Technician (Coder-Outpatient and Inpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 55882 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896187300) |
-| Pharmacy Technician | Veterans Health Administration | Anywhere in the U.S. (remote job) | Monday-Friday 8:30-5:00 MT | 50460 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896185500) |
-| Supervisory Management & Program Analyst | Veterans Health Administration | Multiple Locations | Not listed | 125776 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896116200) |
-| Nurse, Chief Sterile Processing Service Officer | Veterans Health Administration | Location Negotiable After Selection | Not listed | 157255 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896254600) |
-| Nurse - VISN Accreditation Program Officer | Veterans Health Administration | Location Negotiable After Selection | Not listed | 126271 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896151900) |
-| Health Science Specialist | Veterans Health Administration | Multiple Locations | Not listed | 106437 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896113600) |
-| Nurse-Clinical Risk Management Officer | Veterans Health Administration | Location Negotiable After Selection | Not listed | 126271 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896158200) |
-| Pharmacy Supervisor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 117293 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896224500) |
-| Medical Records Technician (Clinical Documentation Improvement Specialist (Outpatient and Patient)) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 62729 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896252700) |
+| Medical Records Technician (Coder)- Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 62392 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896249900) |
+| Medical Records Technician (Coder) Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896301800) |
+| Special Counsel | Securities and Exchange Commission | Multiple Locations | Not listed | 161608 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896234500) |
+| VISN 2 Southeast Network Health System Specialist - System Redesign Program Manager | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896396900) |
+| VISN 2 Southeast Network Nurse (VISN Patient Safety Officer) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 102602 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896357300) |
+| VISN 2 Southeast Network Nurse (VISN Clinical Risk Management Officer) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 102602 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896356000) |
+| Health System Specialist | Veterans Health Administration | Location Negotiable After Selection | Not listed | 106437 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896424700) |
+| Health System Specialist  (Integrated Clinical Communities) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 106437 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896360600) |
+| Supervisory Health System Specialist | Veterans Health Administration | Multiple Locations | Not listed | 125776 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896370700) |
+| Health System Specialist/Facility Planner | Veterans Health Administration | Los Angeles, California | Not listed | 87061 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896258300) |
+| Organics Compliance Officer Intern | Agricultural Marketing Service | Anywhere in the U.S. (remote job) | 8-30 Hours per week | 0 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/895760400) |
+| Pharmacist (VISN Program Manager) - Pharmacy EHR Informatics | Veterans Health Administration | Multiple Locations | Not listed | 169217 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896350500) |
+| Program Analyst | Immediate Office of the Assistant Secretary for Management | Location Negotiable After Selection | Not listed | 125776 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896365800) |
+| Peer Specialist | Veterans Health Administration | Los Angeles, California | Not listed | 52938 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896422300) |
+| Information Technology Auditor | Office of the Inspector General for Tax Administration | Location Negotiable After Selection | Not listed | 106437 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896050300) |
+| IT Project Manager | Electronic Health Record Modernization | Multiple Locations | Not listed | 90925 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896066200) |
 | IT Specialist (Policy and Planning) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 107446 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896058800) |
-| Supervisory Veterans Service Representative | Veterans Benefits Administration | Anywhere in the U.S. (remote job) | Not listed | 90925 | 2026-12-09 | [Apply](https://www.usajobs.gov:443/job/895657000) |
-| Supervisory Medical Records Technician (Coder - Inpatient and Outpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 67970 | 2026-12-09 | [Apply](https://www.usajobs.gov:443/job/895925900) |
+| Pharmacy Technician | Veterans Health Administration | Anywhere in the U.S. (remote job) | Monday-Friday 8:30-5:00 MT | 50460 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896185500) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 49 |
+| Total jobs found | 95 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-11T16:15:38Z |
+| Last updated | 2026-12-12T06:22:10Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 49 jobs
+- USAJobs: 95 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-11T16:15:38Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-12T06:22:10Z_
