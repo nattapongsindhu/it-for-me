@@ -1,20 +1,18 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-12T15%3A30%3A27Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-95-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-13T05%3A03%3A45Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-97-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 12, 2026
+## Latest Jobs - December 13, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
 | Aviation Safety Assistant  (Office Automation) | Federal Aviation Administration | FAA Nationwide-Selectee Remains in Current Duty Location | Not listed | 38791 | 2026-12-12 | [Apply](https://www.usajobs.gov:443/job/892604300) |
-| Medical Records Technician (Coder- Outpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 55882 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896292900) |
-| Medical Records Technician (Coder)- Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 62392 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896249900) |
 | Medical Records Technician (Coder) Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896301800) |
 | Special Counsel | Securities and Exchange Commission | Multiple Locations | Not listed | 161608 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896234500) |
 | VISN 2 Southeast Network Health System Specialist - System Redesign Program Manager | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896396900) |
@@ -32,6 +30,8 @@
 | IT Project Manager | Electronic Health Record Modernization | Multiple Locations | Not listed | 90925 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896066200) |
 | IT Specialist (Policy and Planning) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 107446 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896058800) |
 | Pharmacy Technician | Veterans Health Administration | Anywhere in the U.S. (remote job) | Monday-Friday 8:30-5:00 MT | 50460 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896185500) |
+| Financial Management Specialist | Office of the Assistant Secretary for Administration and Management | Location Negotiable After Selection | Not listed | 133007 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896021500) |
+| Health Science Specialist | Veterans Health Administration | Multiple Locations | Not listed | 106437 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896113600) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 95 |
+| Total jobs found | 97 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-12T15:30:27Z |
+| Last updated | 2026-12-13T05:03:45Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 95 jobs
+- USAJobs: 97 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-12T15:30:27Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-13T05:03:45Z_

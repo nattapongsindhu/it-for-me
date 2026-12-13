@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:30:29Z",
+  "updated": "2026-12-13T05:03:46Z",
   "count": 4,
   "sources": [
     "Cedars-Sinai",
@@ -7,22 +7,6 @@
   ],
   "track_slug": "hospital-careers",
   "jobs": [
-    {
-      "title": "CT Technologist II - 12-Hour Night Shift - $7500 Hiring Incentive! Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22593",
-      "company": "Cedars-Sinai",
-      "hospital_name": "Cedars-Sinai",
-      "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/ct-technologist-ii-12-hour-night-shift-7500-hiring-incentive/252/104104409296",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/ct-technologist-ii-12-hour-night-shift-7500-hiring-incentive/252/104104409296",
-      "track_slug": "hospital-careers",
-      "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: imaging, technologist"
-    },
     {
       "title": "Imaging Team Leader - Breast Services - 8-Hour Day Shift Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22607",
       "company": "Cedars-Sinai",
@@ -54,6 +38,22 @@
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: imaging"
+    },
+    {
+      "title": "Surgical Technologist I - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22849",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/surgical-technologist-i-operating-room-days/252/104529041840",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/surgical-technologist-i-operating-room-days/252/104529041840",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: technologist"
     },
     {
       "title": "Systems Administrator IV",

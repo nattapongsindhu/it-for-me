@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12T15:30:27Z",
+  "updated": "2026-12-13T05:03:45Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 95,
+  "count": 97,
   "jobs": [
     {
       "title": "Aviation Safety Assistant  (Office Automation)",
@@ -15,30 +15,6 @@
       "type": "",
       "salary_annual": 38791.0,
       "salary_hourly": 18.65
-    },
-    {
-      "title": "Medical Records Technician (Coder- Outpatient)",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/896292900",
-      "salary": "55882",
-      "posted": "2026-12-11",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 55882.0,
-      "salary_hourly": 26.87
-    },
-    {
-      "title": "Medical Records Technician (Coder)- Auditor",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/896249900",
-      "salary": "62392",
-      "posted": "2026-12-11",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 62392.0,
-      "salary_hourly": 30.0
     },
     {
       "title": "Medical Records Technician (Coder) Auditor",
@@ -893,6 +869,18 @@
       "salary_hourly": 168.27
     },
     {
+      "title": "Physician-Diagnostic Radiologist-Recruitment/Relocation Incentive-EDRP Authorized",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/890967600",
+      "salary": "124308",
+      "posted": "2026-10-29",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 124308.0,
+      "salary_hourly": 59.76
+    },
+    {
       "title": "Physician- Gastroenterology",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -1061,6 +1049,30 @@
       "salary_hourly": 24.26
     },
     {
+      "title": "Logistics Management Specialist",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/885616700",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
+    },
+    {
+      "title": "Engineer (Palace Acquire Intern)",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/887072300",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
+    },
+    {
       "title": "IT Specialist",
       "company": "Deputy Assistant Secretary for Information and Technology",
       "location": "Multiple Locations",
@@ -1083,6 +1095,18 @@
       "type": "",
       "salary_annual": 76745.0,
       "salary_hourly": 36.9
+    },
+    {
+      "title": "STUDENT TRAINEE",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/882786200",
+      "salary": "36409",
+      "posted": "2026-09-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 36409.0,
+      "salary_hourly": 17.5
     },
     {
       "title": "IT Specialist 6 month Register-Direct Hire",
