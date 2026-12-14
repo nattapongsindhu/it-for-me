@@ -1,7 +1,7 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-14T04%3A07%3A55Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-97-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-14T15%3A28%3A53Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-101-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
@@ -12,6 +12,11 @@
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
+| Medical Records Technician (Coder-Inpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 55882 | 2026-12-14 | [Apply](https://www.usajobs.gov:443/job/896504200) |
+| Nursing Assistant Float Pool Intermittent | Veterans Health Administration | Los Angeles, California | Not listed | 42947 | 2026-12-14 | [Apply](https://www.usajobs.gov:443/job/896438100) |
+| Registered Nurse Case Management Intermittent | Veterans Health Administration | Los Angeles, California | Not listed | 111502 | 2026-12-14 | [Apply](https://www.usajobs.gov:443/job/896439200) |
+| Registered Nurse Informatics | Veterans Health Administration | Los Angeles, California | Not listed | 135460 | 2026-12-14 | [Apply](https://www.usajobs.gov:443/job/896439500) |
+| Licensed Vocational Nurse - Float Pool (Intermittent) | Veterans Health Administration | Los Angeles, California | Not listed | 58741 | 2026-12-14 | [Apply](https://www.usajobs.gov:443/job/896434500) |
 | Aviation Safety Assistant  (Office Automation) | Federal Aviation Administration | FAA Nationwide-Selectee Remains in Current Duty Location | Not listed | 38791 | 2026-12-12 | [Apply](https://www.usajobs.gov:443/job/892604300) |
 | Medical Records Technician (Coder) Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896301800) |
 | Special Counsel | Securities and Exchange Commission | Multiple Locations | Not listed | 161608 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896234500) |
@@ -27,11 +32,6 @@
 | Program Analyst | Immediate Office of the Assistant Secretary for Management | Location Negotiable After Selection | Not listed | 125776 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896365800) |
 | Peer Specialist | Veterans Health Administration | Los Angeles, California | Not listed | 52938 | 2026-12-11 | [Apply](https://www.usajobs.gov:443/job/896422300) |
 | Information Technology Auditor | Office of the Inspector General for Tax Administration | Location Negotiable After Selection | Not listed | 106437 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896050300) |
-| IT Project Manager | Electronic Health Record Modernization | Multiple Locations | Not listed | 90925 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896066200) |
-| IT Specialist (Policy and Planning) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 107446 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896058800) |
-| Pharmacy Technician | Veterans Health Administration | Anywhere in the U.S. (remote job) | Monday-Friday 8:30-5:00 MT | 50460 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896185500) |
-| Financial Management Specialist | Office of the Assistant Secretary for Administration and Management | Location Negotiable After Selection | Not listed | 133007 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896021500) |
-| Health Science Specialist | Veterans Health Administration | Multiple Locations | Not listed | 106437 | 2026-12-10 | [Apply](https://www.usajobs.gov:443/job/896113600) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 97 |
+| Total jobs found | 101 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-14T04:07:55Z |
+| Last updated | 2026-12-14T15:28:53Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 97 jobs
+- USAJobs: 101 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-14T04:07:55Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-14T15:28:53Z_
