@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-15T10:34:44Z",
-  "count": 3,
+  "updated": "2026-12-15T20:09:20Z",
+  "count": 4,
   "sources": [
-    "Cedars-Sinai"
+    "Cedars-Sinai",
+    "Kaiser Permanente"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
@@ -53,6 +54,22 @@
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: technologist"
+    },
+    {
+      "title": "Desktop",
+      "company": "Kaiser Permanente",
+      "hospital_name": "Kaiser Permanente",
+      "location": "Support Associate Pasadena, CA",
+      "url": "https://www.kaiserpermanentejobs.org/job/pasadena/desktop-support-associate/641/104633299280",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::kaiser permanente::https://www.kaiserpermanentejobs.org/job/pasadena/desktop-support-associate/641/104633299280",
+      "track_slug": "hospital-careers",
+      "type": "Onsite, Regular, Full-time",
+      "match_reason": "Kaiser direct match: desktop"
     }
   ]
 }
