@@ -1,9 +1,8 @@
 {
-  "updated": "2026-12-14T15:28:54Z",
-  "count": 4,
+  "updated": "2026-12-15T10:34:44Z",
+  "count": 3,
   "sources": [
-    "Cedars-Sinai",
-    "Kaiser Permanente"
+    "Cedars-Sinai"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
@@ -54,22 +53,6 @@
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: technologist"
-    },
-    {
-      "title": "Systems Administrator IV",
-      "company": "Kaiser Permanente",
-      "hospital_name": "Kaiser Permanente",
-      "location": "Health Systems - Epic Revenue Cycle Pasadena, CA",
-      "url": "https://www.kaiserpermanentejobs.org/job/pasadena/systems-administrator-iv-health-systems-epic-revenue-cycle/641/103989033984",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::kaiser permanente::https://www.kaiserpermanentejobs.org/job/pasadena/systems-administrator-iv-health-systems-epic-revenue-cycle/641/103989033984",
-      "track_slug": "hospital-careers",
-      "type": "Flexible, Regular, Full-time",
-      "match_reason": "Kaiser direct match: epic, systems administrator"
     }
   ]
 }

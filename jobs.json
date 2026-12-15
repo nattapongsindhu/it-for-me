@@ -1,20 +1,80 @@
 {
-  "updated": "2026-12-14T15:28:53Z",
+  "updated": "2026-12-15T10:34:39Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 101,
+  "count": 98,
   "jobs": [
     {
-      "title": "Medical Records Technician (Coder-Inpatient)",
+      "title": "Human Resources Specialist (Compensation)",
+      "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/896616500",
+      "salary": "143913",
+      "posted": "2026-12-15",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 143913.0,
+      "salary_hourly": 69.19
+    },
+    {
+      "title": "Supervisory Physical Security Specialist",
+      "company": "Internal Revenue Service",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/896575700",
+      "salary": "125776",
+      "posted": "2026-12-15",
+      "source": "USAJobs",
+      "type": "Day Shift: Monday - Friday, start/stop times between 6:00 a.m. and 6:00 p.m.",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Pharmacy Technician",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/896504200",
-      "salary": "55882",
+      "url": "https://www.usajobs.gov:443/job/896586900",
+      "salary": "52339",
       "posted": "2026-12-14",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 55882.0,
-      "salary_hourly": 26.87
+      "salary_annual": 52339.0,
+      "salary_hourly": 25.16
+    },
+    {
+      "title": "Medical Records Technician (Coder)(Outpatient & Inpatient)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896571300",
+      "salary": "56794",
+      "posted": "2026-12-14",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 56794.0,
+      "salary_hourly": 27.3
+    },
+    {
+      "title": "Medical Records Technician (Coder - Outpatient & Inpatient)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896571700",
+      "salary": "37003",
+      "posted": "2026-12-14",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 37003.0,
+      "salary_hourly": 17.79
+    },
+    {
+      "title": "Foreign Affairs Officer",
+      "company": "Department of State Headquarters",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896554600",
+      "salary": "106437",
+      "posted": "2026-12-14",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
     },
     {
       "title": "Nursing Assistant Float Pool Intermittent",
@@ -39,6 +99,18 @@
       "type": "",
       "salary_annual": 111502.0,
       "salary_hourly": 53.61
+    },
+    {
+      "title": "Physician (Psychiatry) Addiction Medicine, National Center for Warrior Independence",
+      "company": "Veterans Health Administration",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov:443/job/896606200",
+      "salary": "295000",
+      "posted": "2026-12-14",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 295000.0,
+      "salary_hourly": 141.83
     },
     {
       "title": "Registered Nurse Informatics",
@@ -137,18 +209,6 @@
       "salary_hourly": 49.33
     },
     {
-      "title": "Health System Specialist",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896424700",
-      "salary": "106437",
-      "posted": "2026-12-11",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
       "title": "Health System Specialist  (Integrated Clinical Communities)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -209,6 +269,30 @@
       "salary_hourly": 81.35
     },
     {
+      "title": "Management and Program Analyst",
+      "company": "Executive Director, Office of Acquisition, Logistics and Construction",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/896319200",
+      "salary": "121785",
+      "posted": "2026-12-11",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 121785.0,
+      "salary_hourly": 58.55
+    },
+    {
+      "title": "VISN 2 Southeast Emergency Manager",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/896371300",
+      "salary": "125776",
+      "posted": "2026-12-11",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
       "title": "Program Analyst",
       "company": "Immediate Office of the Assistant Secretary for Management",
       "location": "Location Negotiable After Selection",
@@ -233,18 +317,6 @@
       "salary_hourly": 25.45
     },
     {
-      "title": "Information Technology Auditor",
-      "company": "Office of the Inspector General for Tax Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896050300",
-      "salary": "106437",
-      "posted": "2026-12-10",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
       "title": "IT Project Manager",
       "company": "Electronic Health Record Modernization",
       "location": "Multiple Locations",
@@ -255,6 +327,18 @@
       "type": "",
       "salary_annual": 90925.0,
       "salary_hourly": 43.71
+    },
+    {
+      "title": "Information Technology Auditor",
+      "company": "Office of the Inspector General for Tax Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/896050300",
+      "salary": "106437",
+      "posted": "2026-12-10",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
     },
     {
       "title": "IT Specialist (Policy and Planning)",
@@ -437,30 +521,6 @@
       "salary_hourly": 51.17
     },
     {
-      "title": "Information Technology Specialist",
-      "company": "Deputy Assistant Secretary for Information and Technology",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895715200",
-      "salary": "106437",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
-      "title": "Supervisory Information Technology Specialist",
-      "company": "Forest Service",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895533700",
-      "salary": "90925",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 90925.0,
-      "salary_hourly": 43.71
-    },
-    {
       "title": "Cybersecurity Advisor (Law Enforcement Liaison)",
       "company": "Cybersecurity and Infrastructure Security Agency",
       "location": "Multiple Locations",
@@ -471,30 +531,6 @@
       "type": "",
       "salary_annual": 90925.0,
       "salary_hourly": 43.71
-    },
-    {
-      "title": "Supervisory Management & Program Analyst-Temporary Promotion (NTE 1 Year)",
-      "company": "Deputy Assistant Secretary for Information and Technology",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895538900",
-      "salary": "126384",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 126384.0,
-      "salary_hourly": 60.76
-    },
-    {
-      "title": "Supervisory Resource Manager",
-      "company": "Cybersecurity and Infrastructure Security Agency",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895751200",
-      "salary": "169279",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 169279.0,
-      "salary_hourly": 81.38
     },
     {
       "title": "Student Volunteer (Intern)",
@@ -521,18 +557,6 @@
       "salary_hourly": 71.13
     },
     {
-      "title": "Supervisory Health System Specialist - Access Operations Director",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895678500",
-      "salary": "125776",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Contract Specialist",
       "company": "Executive Director, Office of Acquisition, Logistics and Construction",
       "location": "Multiple Locations",
@@ -543,30 +567,6 @@
       "type": "",
       "salary_annual": 50460.0,
       "salary_hourly": 24.26
-    },
-    {
-      "title": "Chief Nurse (Community Care) Detail Not to Exceed 120 Days",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895842800",
-      "salary": "228000",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 228000.0,
-      "salary_hourly": 109.62
-    },
-    {
-      "title": "Supervisory Program Analyst (Immigration)",
-      "company": "Employment and Training Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/895656100",
-      "salary": "125776",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
     },
     {
       "title": "Field Medical Coordinator - Risk Manager (O-4/O-5 Billet) Non-Supervisory",
@@ -629,66 +629,6 @@
       "salary_hourly": 1.0
     },
     {
-      "title": "HSA 2.4 - Emergency Management Specialist (HSA Emergency Management Officer/Coordinator)",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895474200",
-      "salary": "106437",
-      "posted": "2026-12-07",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
-      "title": "Business Implementation Manager",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895519100",
-      "salary": "147945",
-      "posted": "2026-12-07",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 147945.0,
-      "salary_hourly": 71.13
-    },
-    {
-      "title": "Medical Records Technician (Coder) Outpatient",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/895326100",
-      "salary": "36409",
-      "posted": "2026-12-04",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 36409.0,
-      "salary_hourly": 17.5
-    },
-    {
-      "title": "Human Resources Specialist (Classification)",
-      "company": "Bureau of Indian Education",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895356000",
-      "salary": "106437",
-      "posted": "2026-12-04",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
-      "title": "Task Manager (O-5 Billet) Non-Supervisory",
-      "company": "Immigration and Customs Enforcement",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/895170900",
-      "salary": "1",
-      "posted": "2026-12-04",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 2080.0,
-      "salary_hourly": 1.0
-    },
-    {
       "title": "Assistant Director",
       "company": "Securities and Exchange Commission",
       "location": "Multiple Locations",
@@ -701,16 +641,16 @@
       "salary_hourly": 82.36
     },
     {
-      "title": "Refugee Officer",
-      "company": "Citizenship and Immigration Services",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/895123400",
-      "salary": "90925",
-      "posted": "2026-12-03",
+      "title": "Task Manager (O-5 Billet) Non-Supervisory",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/895170900",
+      "salary": "1",
+      "posted": "2026-12-04",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 90925.0,
-      "salary_hourly": 43.71
+      "salary_annual": 2080.0,
+      "salary_hourly": 1.0
     },
     {
       "title": "Director for Market Risk, NB-0570-VII",
@@ -735,18 +675,6 @@
       "type": "",
       "salary_annual": 89508.0,
       "salary_hourly": 43.03
-    },
-    {
-      "title": "Physician - Urology",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894976000",
-      "salary": "124308",
-      "posted": "2026-12-02",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 124308.0,
-      "salary_hourly": 59.76
     },
     {
       "title": "2027 Junior Fellows Program (Remote Internship)",
@@ -807,18 +735,6 @@
       "type": "",
       "salary_annual": 52727.0,
       "salary_hourly": 25.35
-    },
-    {
-      "title": "Supervisory IT Specialist (SI)",
-      "company": "Treasury, Departmental Offices",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/893002700",
-      "salary": "147945",
-      "posted": "2026-11-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 147945.0,
-      "salary_hourly": 71.13
     },
     {
       "title": "SI Software Engineer",
@@ -903,6 +819,18 @@
       "type": "",
       "salary_annual": 124308.0,
       "salary_hourly": 59.76
+    },
+    {
+      "title": "Supvy Detention & Deportation Officer-DFOD(Reemployed Annuitant & CTAP/ICTAP/RPL)(Term Appointment)",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/890238200",
+      "salary": "152040",
+      "posted": "2026-10-26",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 152040.0,
+      "salary_hourly": 73.1
     },
     {
       "title": "Physician- Gastroenterology",
@@ -1023,6 +951,18 @@
       "type": "",
       "salary_annual": 2080.0,
       "salary_hourly": 1.0
+    },
+    {
+      "title": "Engineer (Palace Acquire Intern)",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/887072300",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
     },
     {
       "title": "Compliance-Healthcare Risk Management Program Manager (O-5 Billet) Non-Supervisory",
@@ -1155,6 +1095,30 @@
       "type": "",
       "salary_annual": 89508.0,
       "salary_hourly": 43.03
+    },
+    {
+      "title": "Physician (Diagnostic-Radiologist) - Neuroradiology",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/881409800",
+      "salary": "385000",
+      "posted": "2026-08-20",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 385000.0,
+      "salary_hourly": 185.1
+    },
+    {
+      "title": "Physical Science",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/863324300",
+      "salary": "22584",
+      "posted": "2026-03-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 22584.0,
+      "salary_hourly": 10.86
     },
     {
       "title": "Information Technology",
