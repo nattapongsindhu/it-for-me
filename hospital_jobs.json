@@ -1,28 +1,11 @@
 {
-  "updated": "2026-12-15T20:09:20Z",
-  "count": 4,
+  "updated": "2026-12-16T06:20:29Z",
+  "count": 3,
   "sources": [
-    "Cedars-Sinai",
-    "Kaiser Permanente"
+    "Cedars-Sinai"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
-    {
-      "title": "Imaging Team Leader - Breast Services - 8-Hour Day Shift Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22607",
-      "company": "Cedars-Sinai",
-      "hospital_name": "Cedars-Sinai",
-      "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/imaging-team-leader-breast-services-8-hour-day-shift/252/104142079440",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/imaging-team-leader-breast-services-8-hour-day-shift/252/104142079440",
-      "track_slug": "hospital-careers",
-      "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: imaging"
-    },
     {
       "title": "Imaging Team Leader - Vascular Lab - 8-Hour Evening Shift Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22818",
       "company": "Cedars-Sinai",
@@ -56,20 +39,20 @@
       "match_reason": "Cedars-Sinai direct match: technologist"
     },
     {
-      "title": "Desktop",
-      "company": "Kaiser Permanente",
-      "hospital_name": "Kaiser Permanente",
-      "location": "Support Associate Pasadena, CA",
-      "url": "https://www.kaiserpermanentejobs.org/job/pasadena/desktop-support-associate/641/104633299280",
+      "title": "Surgical Technologist II - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22917",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/surgical-technologist-ii-operating-room-days/252/104658953504",
       "salary": "",
       "salary_annual": null,
       "salary_hourly": null,
       "posted": "",
       "source": "Hospital_Direct",
-      "source_key": "hospital_direct::kaiser permanente::https://www.kaiserpermanentejobs.org/job/pasadena/desktop-support-associate/641/104633299280",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/surgical-technologist-ii-operating-room-days/252/104658953504",
       "track_slug": "hospital-careers",
-      "type": "Onsite, Regular, Full-time",
-      "match_reason": "Kaiser direct match: desktop"
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: technologist"
     }
   ]
 }
