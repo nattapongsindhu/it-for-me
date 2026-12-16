@@ -1,43 +1,11 @@
 {
-  "updated": "2026-12-16T12:12:28Z",
-  "count": 3,
+  "updated": "2026-12-16T21:31:44Z",
+  "count": 1,
   "sources": [
     "Cedars-Sinai"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
-    {
-      "title": "Imaging Team Leader - Vascular Lab - 8-Hour Evening Shift Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 22818",
-      "company": "Cedars-Sinai",
-      "hospital_name": "Cedars-Sinai",
-      "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/imaging-team-leader-vascular-lab-8-hour-evening-shift/252/104474816592",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/imaging-team-leader-vascular-lab-8-hour-evening-shift/252/104474816592",
-      "track_slug": "hospital-careers",
-      "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: imaging"
-    },
-    {
-      "title": "Surgical Technologist I - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22849",
-      "company": "Cedars-Sinai",
-      "hospital_name": "Cedars-Sinai",
-      "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/surgical-technologist-i-operating-room-days/252/104529041840",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/surgical-technologist-i-operating-room-days/252/104529041840",
-      "track_slug": "hospital-careers",
-      "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: technologist"
-    },
     {
       "title": "Surgical Technologist II - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22917",
       "company": "Cedars-Sinai",

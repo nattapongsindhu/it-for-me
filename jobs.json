@@ -1,32 +1,92 @@
 {
-  "updated": "2026-12-16T12:12:26Z",
+  "updated": "2026-12-16T21:31:43Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 105,
+  "count": 103,
   "jobs": [
     {
-      "title": "Supervisory General Field Representative (Electric)",
-      "company": "Agriculture, Rural Development",
+      "title": "Psychiatrist (Remote w/Recruitment-EDRP Incentive)",
+      "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/896803600",
-      "salary": "125776",
+      "url": "https://www.usajobs.gov:443/job/896946000",
+      "salary": "225000",
       "posted": "2026-12-16",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
+      "salary_annual": 225000.0,
+      "salary_hourly": 108.17
     },
     {
-      "title": "Border Patrol Agent (Assistant Chief)",
-      "company": "Customs and Border Protection",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896316900",
-      "salary": "129258",
+      "title": "Medical Records Technician - Coder Outpatient & Inpatient",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896996500",
+      "salary": "55882",
       "posted": "2026-12-16",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 129258.0,
-      "salary_hourly": 62.14
+      "salary_annual": 55882.0,
+      "salary_hourly": 26.87
+    },
+    {
+      "title": "Veterans Service Representative (Authorizer)",
+      "company": "Veterans Benefits Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896857200",
+      "salary": "74678",
+      "posted": "2026-12-16",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 74678.0,
+      "salary_hourly": 35.9
+    },
+    {
+      "title": "Medical Records Technician (Coder-Outpatient and Inpatient)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896955600",
+      "salary": "36409",
+      "posted": "2026-12-16",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 36409.0,
+      "salary_hourly": 17.5
+    },
+    {
+      "title": "Senior Human Performance (Factors) Accident Investigator, GS-1801-14 - DIRECT HIRE",
+      "company": "National Transportation Safety Board",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896885200",
+      "salary": "107446",
+      "posted": "2026-12-16",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 107446.0,
+      "salary_hourly": 51.66
+    },
+    {
+      "title": "Registered Nurse Informatics",
+      "company": "Veterans Health Administration",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov:443/job/896915300",
+      "salary": "135460",
+      "posted": "2026-12-16",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 135460.0,
+      "salary_hourly": 65.12
+    },
+    {
+      "title": "Registered Nurse Off Tour Supervisor",
+      "company": "Veterans Health Administration",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov:443/job/896970700",
+      "salary": "149725",
+      "posted": "2026-12-16",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 149725.0,
+      "salary_hourly": 71.98
     },
     {
       "title": "Health System Specialist - Executive Assistant to the Chief Nurse Officer",
@@ -53,18 +113,6 @@
       "salary_hourly": 60.47
     },
     {
-      "title": "Lead Contact Representative",
-      "company": "Veterans Health Administration",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/896836700",
-      "salary": "47738",
-      "posted": "2026-12-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 47738.0,
-      "salary_hourly": 22.95
-    },
-    {
       "title": "Immigration Judge",
       "company": "Executive Office for Immigration Review",
       "location": "Anywhere in the U.S. (remote job)",
@@ -75,6 +123,18 @@
       "type": "",
       "salary_annual": 161590.0,
       "salary_hourly": 77.69
+    },
+    {
+      "title": "Social Worker (Emergency Services Coordinator)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/896871500",
+      "salary": "89508",
+      "posted": "2026-12-16",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 89508.0,
+      "salary_hourly": 43.03
     },
     {
       "title": "Attorney Advisor (Counsel to the Deputy Director)",
@@ -257,18 +317,6 @@
       "salary_hourly": 51.17
     },
     {
-      "title": "Human Resources Specialist",
-      "company": "Internal Revenue Service",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/896357400",
-      "salary": "125776",
-      "posted": "2026-12-14",
-      "source": "USAJobs",
-      "type": "Tour of Duty: Monday to Friday 8:00am - 4:30pm, 40 hours per week",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Nursing Assistant Float Pool Intermittent",
       "company": "Veterans Health Administration",
       "location": "Los Angeles, California",
@@ -291,18 +339,6 @@
       "type": "",
       "salary_annual": 111502.0,
       "salary_hourly": 53.61
-    },
-    {
-      "title": "Registered Nurse Informatics",
-      "company": "Veterans Health Administration",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov:443/job/896439500",
-      "salary": "135460",
-      "posted": "2026-12-14",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 135460.0,
-      "salary_hourly": 65.12
     },
     {
       "title": "Licensed Vocational Nurse - Float Pool (Intermittent)",
@@ -339,18 +375,6 @@
       "type": "",
       "salary_annual": 61722.0,
       "salary_hourly": 29.67
-    },
-    {
-      "title": "Organics Compliance Officer Intern",
-      "company": "Agricultural Marketing Service",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/895760400",
-      "salary": "0",
-      "posted": "2026-12-11",
-      "source": "USAJobs",
-      "type": "8-30 Hours per week",
-      "salary_annual": null,
-      "salary_hourly": null
     },
     {
       "title": "Special Counsel",
@@ -435,6 +459,18 @@
       "type": "",
       "salary_annual": 87061.0,
       "salary_hourly": 41.86
+    },
+    {
+      "title": "Organics Compliance Officer Intern",
+      "company": "Agricultural Marketing Service",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/895760400",
+      "salary": "0",
+      "posted": "2026-12-11",
+      "source": "USAJobs",
+      "type": "8-30 Hours per week",
+      "salary_annual": null,
+      "salary_hourly": null
     },
     {
       "title": "Management and Program Analyst",
@@ -543,18 +579,6 @@
       "type": "",
       "salary_annual": 107446.0,
       "salary_hourly": 51.66
-    },
-    {
-      "title": "Supervisory Health Insurance Specialist",
-      "company": "Centers for Medicare & Medicaid Services",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/896008100",
-      "salary": "126384",
-      "posted": "2026-12-10",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 126384.0,
-      "salary_hourly": 60.76
     },
     {
       "title": "Supervisory Program Specialist",
@@ -857,18 +881,6 @@
       "salary_hourly": 1.0
     },
     {
-      "title": "Deputy Program Manager",
-      "company": "Department of Homeland Security Headquarters",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/892209300",
-      "salary": "125776",
-      "posted": "2026-11-05",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Physician-Remote Diagnostic Radiologist (Recruitment/Relocation Authorized)",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -1089,42 +1101,6 @@
       "company": "Air Force Civilian Career Training",
       "location": "Multiple Locations",
       "url": "https://www.usajobs.gov:443/job/885616700",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Operations Research Analyst",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887073500",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Computer Scientist",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887073900",
-      "salary": "57331",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 57331.0,
-      "salary_hourly": 27.56
-    },
-    {
-      "title": "Biological Scientist (Environmental)",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887075100",
       "salary": "50460",
       "posted": "2026-10-01",
       "source": "USAJobs",
