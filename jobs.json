@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T07:02:12Z",
+  "updated": "2026-12-17T18:13:05Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 98,
+  "count": 100,
   "jobs": [
     {
       "title": "Medical Records Administration Specialist",
@@ -39,6 +39,30 @@
       "type": "",
       "salary_annual": 88168.0,
       "salary_hourly": 42.39
+    },
+    {
+      "title": "Chief of Protective Security",
+      "company": "Cybersecurity and Infrastructure Security Agency",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/897112300",
+      "salary": "156451",
+      "posted": "2026-12-17",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 156451.0,
+      "salary_hourly": 75.22
+    },
+    {
+      "title": "Contract Administrator",
+      "company": "Defense Contract Management Agency",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/897129300",
+      "salary": "74678",
+      "posted": "2026-12-17",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 74678.0,
+      "salary_hourly": 35.9
     },
     {
       "title": "Supervisory Administrative Officer",

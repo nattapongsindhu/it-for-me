@@ -1,7 +1,7 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-17T07%3A02%3A12Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-98-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-17T18%3A13%3A05Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-100-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
@@ -15,6 +15,8 @@
 | Medical Records Administration Specialist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 42552 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896939400) |
 | Staff Psychologist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 106437 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896937500) |
 | Registered Nurse - Clinical Resource Hub Specialty Care (GI/Hepatology) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 88168 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896910400) |
+| Chief of Protective Security | Cybersecurity and Infrastructure Security Agency | Multiple Locations | Not listed | 156451 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/897112300) |
+| Contract Administrator | Defense Contract Management Agency | Location Negotiable After Selection | Not listed | 74678 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/897129300) |
 | Supervisory Administrative Officer | Office of Inspector General | Location Negotiable After Selection | Not listed | 125776 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896294400) |
 | Education Program Administrator | Bureau of Indian Education | Location Negotiable After Selection | Not listed | 125776 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896923500) |
 | Supervisory Management & Program Analyst | Executive Director, Office of Acquisition, Logistics and Construction | Location Negotiable After Selection | Not listed | 125776 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896877100) |
@@ -30,8 +32,6 @@
 | Health System Specialist - Executive Assistant to the Chief Nurse Officer | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-16 | [Apply](https://www.usajobs.gov:443/job/896833900) |
 | Health System Specialist - Group Practice Manager | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-16 | [Apply](https://www.usajobs.gov:443/job/896834000) |
 | Lead Contact Representative | Veterans Health Administration | Multiple Locations | Not listed | 47738 | 2026-12-16 | [Apply](https://www.usajobs.gov:443/job/896836700) |
-| Immigration Judge | Executive Office for Immigration Review | Anywhere in the U.S. (remote job) | Not listed | 161590 | 2026-12-16 | [Apply](https://www.usajobs.gov:443/job/895509700) |
-| Attorney Advisor (Counsel to the Deputy Director) | Executive Office for Immigration Review | Location Negotiable After Selection | Not listed | 125776 | 2026-12-16 | [Apply](https://www.usajobs.gov:443/job/896808400) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 98 |
+| Total jobs found | 100 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-17T07:02:12Z |
+| Last updated | 2026-12-17T18:13:05Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 98 jobs
+- USAJobs: 100 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-17T07:02:12Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-17T18:13:05Z_
