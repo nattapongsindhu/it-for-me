@@ -1,9 +1,57 @@
 {
-  "updated": "2026-12-17T18:13:05Z",
+  "updated": "2026-12-18T06:25:17Z",
   "zip": "90029",
   "radius_mi": 5,
   "count": 100,
   "jobs": [
+    {
+      "title": "2027 Summer Library of Congress Intern (Remote)",
+      "company": "Library of Congress",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/897103700",
+      "salary": "17.47",
+      "posted": "2026-12-18",
+      "source": "USAJobs",
+      "type": "Full-time - 40 hours per week. Interns must be able to work the majority of their schedule between 6:30 am - 6:00 pm Eastern Time, Monday through Friday and attend mandatory orientation on June 1, 2027.",
+      "salary_annual": 36337.6,
+      "salary_hourly": 17.47
+    },
+    {
+      "title": "Emergency Management Specialist (O-5 Billet) Non-Supervisory",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/897114000",
+      "salary": "1",
+      "posted": "2026-12-18",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 2080.0,
+      "salary_hourly": 1.0
+    },
+    {
+      "title": "Managing Director - Operations",
+      "company": "Government Accountability Office",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/897142900",
+      "salary": "151661",
+      "posted": "2026-12-18",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 151661.0,
+      "salary_hourly": 72.91
+    },
+    {
+      "title": "Medical Support Assistant (Advanced)",
+      "company": "Veterans Health Administration",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov:443/job/896823400",
+      "salary": "56247",
+      "posted": "2026-12-18",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 56247.0,
+      "salary_hourly": 27.04
+    },
     {
       "title": "Medical Records Administration Specialist",
       "company": "Veterans Health Administration",
@@ -27,6 +75,30 @@
       "type": "",
       "salary_annual": 106437.0,
       "salary_hourly": 51.17
+    },
+    {
+      "title": "Registered Nurse-Clinical Contact Center",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/897214900",
+      "salary": "96237",
+      "posted": "2026-12-17",
+      "source": "USAJobs",
+      "type": "8-hour shifts, every other weekend, and some holidays",
+      "salary_annual": 96237.0,
+      "salary_hourly": 46.27
+    },
+    {
+      "title": "Chief Nurse - Legacy VISN 1 Clinical Contact Center",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/897148900",
+      "salary": "139618",
+      "posted": "2026-12-17",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 139618.0,
+      "salary_hourly": 67.12
     },
     {
       "title": "Registered Nurse - Clinical Resource Hub Specialty Care (GI/Hepatology)",
@@ -81,6 +153,18 @@
       "company": "Bureau of Indian Education",
       "location": "Location Negotiable After Selection",
       "url": "https://www.usajobs.gov:443/job/896923500",
+      "salary": "125776",
+      "posted": "2026-12-17",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Health System Specialist (Executive Assistant to Regional Quality Officer)",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/897225400",
       "salary": "125776",
       "posted": "2026-12-17",
       "source": "USAJobs",
@@ -425,18 +509,6 @@
       "salary_hourly": 79.76
     },
     {
-      "title": "Foreign Affairs Officer",
-      "company": "Department of State Headquarters",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/896554600",
-      "salary": "106437",
-      "posted": "2026-12-14",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
-    },
-    {
       "title": "Nursing Assistant Float Pool Intermittent",
       "company": "Veterans Health Administration",
       "location": "Los Angeles, California",
@@ -459,18 +531,6 @@
       "type": "",
       "salary_annual": 111502.0,
       "salary_hourly": 53.61
-    },
-    {
-      "title": "Licensed Vocational Nurse - Float Pool (Intermittent)",
-      "company": "Veterans Health Administration",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov:443/job/896434500",
-      "salary": "58741",
-      "posted": "2026-12-14",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 58741.0,
-      "salary_hourly": 28.24
     },
     {
       "title": "Aviation Safety Assistant  (Office Automation)",
@@ -533,18 +593,6 @@
       "salary_hourly": 41.86
     },
     {
-      "title": "Organics Compliance Officer Intern",
-      "company": "Agricultural Marketing Service",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/895760400",
-      "salary": "0",
-      "posted": "2026-12-11",
-      "source": "USAJobs",
-      "type": "8-30 Hours per week",
-      "salary_annual": null,
-      "salary_hourly": null
-    },
-    {
       "title": "Management and Program Analyst",
       "company": "Executive Director, Office of Acquisition, Logistics and Construction",
       "location": "Multiple Locations",
@@ -555,18 +603,6 @@
       "type": "",
       "salary_annual": 121785.0,
       "salary_hourly": 58.55
-    },
-    {
-      "title": "Peer Specialist",
-      "company": "Veterans Health Administration",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov:443/job/896422300",
-      "salary": "52938",
-      "posted": "2026-12-11",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 52938.0,
-      "salary_hourly": 25.45
     },
     {
       "title": "Information Technology Auditor",
@@ -627,18 +663,6 @@
       "type": "",
       "salary_annual": 125776.0,
       "salary_hourly": 60.47
-    },
-    {
-      "title": "Cybersecurity Advisor (Law Enforcement Liaison)",
-      "company": "Cybersecurity and Infrastructure Security Agency",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/895777900",
-      "salary": "90925",
-      "posted": "2026-12-08",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 90925.0,
-      "salary_hourly": 43.71
     },
     {
       "title": "Student Volunteer (Intern)",
@@ -737,18 +761,6 @@
       "salary_hourly": 1.0
     },
     {
-      "title": "Director for Market Risk, NB-0570-VII",
-      "company": "Office of the Comptroller of the Currency",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/895033100",
-      "salary": "138791",
-      "posted": "2026-12-03",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 138791.0,
-      "salary_hourly": 66.73
-    },
-    {
       "title": "Maintenance and Repair Specialist ",
       "company": "Federal Acquisition Service",
       "location": "Multiple Locations",
@@ -771,30 +783,6 @@
       "type": "40 hours per week. Junior Fellows must be available to begin work between 6:30 am and 9:30 am (ET) and end work between 3:00 pm and 6:00 pm (ET) Monday through Friday. Junior Fellows must attend mandatory orientation on May 17, 2027.",
       "salary_annual": 36337.6,
       "salary_hourly": 17.47
-    },
-    {
-      "title": "Physician - Diagnostic Radiologist",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/894111500",
-      "salary": "350000",
-      "posted": "2026-11-24",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 350000.0,
-      "salary_hourly": 168.27
-    },
-    {
-      "title": "Supervisory Health System Specialist (Corporate Compliance Chief)",
-      "company": "Veterans Health Administration",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov:443/job/893813600",
-      "salary": "146632",
-      "posted": "2026-11-20",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 146632.0,
-      "salary_hourly": 70.5
     },
     {
       "title": "IT Cybersecurity Specialist",
@@ -869,6 +857,18 @@
       "salary_hourly": 1.0
     },
     {
+      "title": "Deputy Program Manager",
+      "company": "Department of Homeland Security Headquarters",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/892209300",
+      "salary": "125776",
+      "posted": "2026-11-05",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
       "title": "Physician-Remote Diagnostic Radiologist (Recruitment/Relocation Authorized)",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -891,6 +891,18 @@
       "type": "",
       "salary_annual": 124308.0,
       "salary_hourly": 59.76
+    },
+    {
+      "title": "Supvy Detention & Deportation Officer-DFOD(Reemployed Annuitant & CTAP/ICTAP/RPL)(Term Appointment)",
+      "company": "Immigration and Customs Enforcement",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/890238200",
+      "salary": "152040",
+      "posted": "2026-10-26",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 152040.0,
+      "salary_hourly": 73.1
     },
     {
       "title": "Physician- Gastroenterology",
@@ -1095,18 +1107,6 @@
       "type": "",
       "salary_annual": 76745.0,
       "salary_hourly": 36.9
-    },
-    {
-      "title": "STUDENT TRAINEE",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/882786200",
-      "salary": "36409",
-      "posted": "2026-09-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 36409.0,
-      "salary_hourly": 17.5
     },
     {
       "title": "IT Specialist 6 month Register-Direct Hire",
