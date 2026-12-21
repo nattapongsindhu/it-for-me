@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-20T17:36:54Z",
+  "updated": "2026-12-21T07:04:07Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 102,
+  "count": 103,
   "jobs": [
+    {
+      "title": "IT Software Engineer (Tech Force Dec 26)",
+      "company": "Office of Personnel Management",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/897343300",
+      "salary": "125776",
+      "posted": "2026-12-21",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Supervisory Program Analyst",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/897361300",
+      "salary": "89508",
+      "posted": "2026-12-21",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 89508.0,
+      "salary_hourly": 43.03
+    },
+    {
+      "title": "Supervisory Immigration Services Officer",
+      "company": "Citizenship and Immigration Services",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov:443/job/897409100",
+      "salary": "146632",
+      "posted": "2026-12-21",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 146632.0,
+      "salary_hourly": 70.5
+    },
     {
       "title": "Information Technology Specialist (SYSANALYSIS/APPSW)",
       "company": "Western Area Power Administration",
@@ -173,18 +209,6 @@
       "salary_hourly": 20.46
     },
     {
-      "title": "Budget Analyst",
-      "company": "Centers for Medicare & Medicaid Services",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896892600",
-      "salary": "121785",
-      "posted": "2026-12-17",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 121785.0,
-      "salary_hourly": 58.55
-    },
-    {
       "title": "Chief of Protective Security",
       "company": "Cybersecurity and Infrastructure Security Agency",
       "location": "Multiple Locations",
@@ -269,6 +293,18 @@
       "salary_hourly": 51.17
     },
     {
+      "title": "Budget Analyst",
+      "company": "Centers for Medicare & Medicaid Services",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/896892600",
+      "salary": "121785",
+      "posted": "2026-12-17",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 121785.0,
+      "salary_hourly": 58.55
+    },
+    {
       "title": "Supervisory Management & Program Analyst (RCS Deputy Operations Officer)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -305,18 +341,6 @@
       "salary_hourly": 17.5
     },
     {
-      "title": "Supervisory General Field Representative (Electric)",
-      "company": "Agriculture, Rural Development",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/896803600",
-      "salary": "125776",
-      "posted": "2026-12-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Senior Human Performance (Factors) Accident Investigator, GS-1801-14 - DIRECT HIRE",
       "company": "National Transportation Safety Board",
       "location": "Anywhere in the U.S. (remote job)",
@@ -327,18 +351,6 @@
       "type": "",
       "salary_annual": 107446.0,
       "salary_hourly": 51.66
-    },
-    {
-      "title": "Border Patrol Agent (Assistant Chief)",
-      "company": "Customs and Border Protection",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896316900",
-      "salary": "129258",
-      "posted": "2026-12-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 129258.0,
-      "salary_hourly": 62.14
     },
     {
       "title": "Registered Nurse Informatics",

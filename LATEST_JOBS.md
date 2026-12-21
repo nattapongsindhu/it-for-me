@@ -1,17 +1,20 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-20T17%3A36%3A54Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-102-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-21T07%3A04%3A07Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-103-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 20, 2026
+## Latest Jobs - December 21, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
+| IT Software Engineer (Tech Force Dec 26) | Office of Personnel Management | Multiple Locations | Not listed | 125776 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897343300) |
+| Supervisory Program Analyst | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 89508 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897361300) |
+| Supervisory Immigration Services Officer | Citizenship and Immigration Services | Los Angeles, California | Not listed | 146632 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897409100) |
 | Information Technology Specialist (SYSANALYSIS/APPSW) | Western Area Power Administration | Multiple Locations | Not listed | 106437 | 2026-12-18 | [Apply](https://www.usajobs.gov:443/job/897320000) |
 | Cybersecurity Advisor | Cybersecurity and Infrastructure Security Agency | Multiple Locations | This position will infrequently require work hours beyond a normal business operations schedule. | 107446 | 2026-12-18 | [Apply](https://www.usajobs.gov:443/job/897392100) |
 | 2027 Summer Library of Congress Intern (Remote) | Library of Congress | Anywhere in the U.S. (remote job) | Full-time - 40 hours per week. Interns must be able to work the majority of their schedule between 6:30 am - 6:00 pm Eastern Time, Monday through Friday and attend mandatory orientation on June 1, 2027. | 17.47 | 2026-12-18 | [Apply](https://www.usajobs.gov:443/job/897103700) |
@@ -26,12 +29,9 @@
 | Managing Director - Operations | Government Accountability Office | Multiple Locations | Not listed | 151661 | 2026-12-18 | [Apply](https://www.usajobs.gov:443/job/897142900) |
 | Medical Support Assistant (Advanced) | Veterans Health Administration | Los Angeles, California | Not listed | 56247 | 2026-12-18 | [Apply](https://www.usajobs.gov:443/job/896823400) |
 | Medical Records Administration Specialist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 42552 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896939400) |
-| Budget Analyst | Centers for Medicare & Medicaid Services | Location Negotiable After Selection | Not listed | 121785 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896892600) |
 | Chief of Protective Security | Cybersecurity and Infrastructure Security Agency | Multiple Locations | Not listed | 156451 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/897112300) |
 | Contract Administrator | Defense Contract Management Agency | Location Negotiable After Selection | Not listed | 74678 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/897129300) |
 | Education Program Administrator | Bureau of Indian Education | Location Negotiable After Selection | Not listed | 125776 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/896923500) |
-| Health System Specialist (Executive Assistant to Regional Quality Officer) | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/897225400) |
-| Medical Support Assistant | Veterans Health Administration | Location Negotiable After Selection | Not listed | 42188 | 2026-12-17 | [Apply](https://www.usajobs.gov:443/job/897369900) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 102 |
+| Total jobs found | 103 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-20T17:36:54Z |
+| Last updated | 2026-12-21T07:04:07Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 102 jobs
+- USAJobs: 103 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-20T17:36:54Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-21T07:04:07Z_
