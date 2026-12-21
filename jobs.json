@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-21T07:04:07Z",
+  "updated": "2026-12-21T21:28:01Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 103,
+  "count": 102,
   "jobs": [
+    {
+      "title": "IT Specialist",
+      "company": "Deputy Assistant Secretary for Information and Technology",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/897448300",
+      "salary": "147945",
+      "posted": "2026-12-21",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 147945.0,
+      "salary_hourly": 71.13
+    },
     {
       "title": "IT Software Engineer (Tech Force Dec 26)",
       "company": "Office of Personnel Management",
@@ -15,6 +27,30 @@
       "type": "",
       "salary_annual": 125776.0,
       "salary_hourly": 60.47
+    },
+    {
+      "title": "Physician (Diagnostic Radiologist)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/897521300",
+      "salary": "300000",
+      "posted": "2026-12-21",
+      "source": "USAJobs",
+      "type": "24 Hours",
+      "salary_annual": 300000.0,
+      "salary_hourly": 144.23
+    },
+    {
+      "title": "Supervisory Protective Security Advisor",
+      "company": "Cybersecurity and Infrastructure Security Agency",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/897441700",
+      "salary": "107446",
+      "posted": "2026-12-21",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 107446.0,
+      "salary_hourly": 51.66
     },
     {
       "title": "Supervisory Program Analyst",
@@ -29,16 +65,16 @@
       "salary_hourly": 43.03
     },
     {
-      "title": "Supervisory Immigration Services Officer",
-      "company": "Citizenship and Immigration Services",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov:443/job/897409100",
-      "salary": "146632",
+      "title": "Supervisory Electrical Engineer",
+      "company": "Western Area Power Administration",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/897497400",
+      "salary": "146848",
       "posted": "2026-12-21",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 146632.0,
-      "salary_hourly": 70.5
+      "salary_annual": 146848.0,
+      "salary_hourly": 70.6
     },
     {
       "title": "Information Technology Specialist (SYSANALYSIS/APPSW)",
@@ -509,18 +545,6 @@
       "salary_hourly": 69.19
     },
     {
-      "title": "Supervisory Physical Security Specialist",
-      "company": "Internal Revenue Service",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/896575700",
-      "salary": "125776",
-      "posted": "2026-12-15",
-      "source": "USAJobs",
-      "type": "Day Shift: Monday - Friday, start/stop times between 6:00 a.m. and 6:00 p.m.",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Nurse (VISN Accreditation Program Officer)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -905,18 +929,6 @@
       "salary_hourly": 59.76
     },
     {
-      "title": "Supvy Detention & Deportation Officer-DFOD(Reemployed Annuitant & CTAP/ICTAP/RPL)(Term Appointment)",
-      "company": "Immigration and Customs Enforcement",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/890238200",
-      "salary": "152040",
-      "posted": "2026-10-26",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 152040.0,
-      "salary_hourly": 73.1
-    },
-    {
       "title": "Physician- Gastroenterology",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -1013,18 +1025,6 @@
       "salary_hourly": 36.19
     },
     {
-      "title": "Engineer (Palace Acquire Intern)",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887072300",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
       "title": "Physician, Medical Asset Support Team (O-6 Billet) Non-Supervisory",
       "company": "Immigration and Customs Enforcement",
       "location": "Location Negotiable After Selection",
@@ -1035,6 +1035,18 @@
       "type": "",
       "salary_annual": 2080.0,
       "salary_hourly": 1.0
+    },
+    {
+      "title": "Engineer (Palace Acquire Intern)",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/887072300",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
     },
     {
       "title": "Compliance-Healthcare Risk Management Program Manager (O-5 Billet) Non-Supervisory",
@@ -1095,30 +1107,6 @@
       "type": "",
       "salary_annual": 50460.0,
       "salary_hourly": 24.26
-    },
-    {
-      "title": "Logistics Management Specialist",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/885616700",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "IT Specialist",
-      "company": "Deputy Assistant Secretary for Information and Technology",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/885842800",
-      "salary": "89508",
-      "posted": "2026-09-29",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 89508.0,
-      "salary_hourly": 43.03
     },
     {
       "title": "Criminal Investigator (Special Agent) (Open Continuous Announcement)",
