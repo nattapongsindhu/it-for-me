@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-22T07:27:29Z",
+  "updated": "2026-12-22T19:48:59Z",
   "count": 3,
   "sources": [
-    "Cedars-Sinai"
+    "Cedars-Sinai",
+    "Kaiser Permanente"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
@@ -23,22 +24,6 @@
       "match_reason": "Cedars-Sinai direct match: epic"
     },
     {
-      "title": "Surgical Technologist I - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22849",
-      "company": "Cedars-Sinai",
-      "hospital_name": "Cedars-Sinai",
-      "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/surgical-technologist-i-operating-room-days/252/104529041840",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/surgical-technologist-i-operating-room-days/252/104529041840",
-      "track_slug": "hospital-careers",
-      "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: technologist"
-    },
-    {
       "title": "Surgical Technologist II - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22917",
       "company": "Cedars-Sinai",
       "hospital_name": "Cedars-Sinai",
@@ -53,6 +38,22 @@
       "track_slug": "hospital-careers",
       "type": "Open",
       "match_reason": "Cedars-Sinai direct match: technologist"
+    },
+    {
+      "title": "IT Consultant II - (SQL & EPIC Data Model)",
+      "company": "Kaiser Permanente",
+      "hospital_name": "Kaiser Permanente",
+      "location": "Pasadena, CA",
+      "url": "https://www.kaiserpermanentejobs.org/job/pasadena/it-consultant-ii-sql-and-epic-data-model/641/104921967664",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::kaiser permanente::https://www.kaiserpermanentejobs.org/job/pasadena/it-consultant-ii-sql-and-epic-data-model/641/104921967664",
+      "track_slug": "hospital-careers",
+      "type": "Flexible, Regular, Full-time",
+      "match_reason": "Kaiser direct match: epic"
     }
   ]
 }
