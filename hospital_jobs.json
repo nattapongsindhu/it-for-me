@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T19:28:06Z",
-  "count": 3,
+  "updated": "2026-12-24T07:15:56Z",
+  "count": 2,
   "sources": [
     "Cedars-Sinai",
     "Kaiser Permanente"
@@ -8,36 +8,20 @@
   "track_slug": "hospital-careers",
   "jobs": [
     {
-      "title": "Senior Epic Clarity Developer (Inpatient Clinical) - Remote",
+      "title": "Radiology Manager - CT Imaging - #1 Hospital in California! Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 23079",
       "company": "Cedars-Sinai",
       "hospital_name": "Cedars-Sinai",
       "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/senior-epic-clarity-developer-inpatient-clinical-remote/252/104784634480",
+      "url": "https://careers.cshs.org/job/los-angeles/radiology-manager-ct-imaging-1-hospital-in-california/252/104980667024",
       "salary": "",
       "salary_annual": null,
       "salary_hourly": null,
       "posted": "",
       "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/senior-epic-clarity-developer-inpatient-clinical-remote/252/104784634480",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/radiology-manager-ct-imaging-1-hospital-in-california/252/104980667024",
       "track_slug": "hospital-careers",
       "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: epic"
-    },
-    {
-      "title": "Surgical Technologist II - Operating Room - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 22917",
-      "company": "Cedars-Sinai",
-      "hospital_name": "Cedars-Sinai",
-      "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/surgical-technologist-ii-operating-room-days/252/104658953504",
-      "salary": "",
-      "salary_annual": null,
-      "salary_hourly": null,
-      "posted": "",
-      "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/surgical-technologist-ii-operating-room-days/252/104658953504",
-      "track_slug": "hospital-careers",
-      "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: technologist"
+      "match_reason": "Cedars-Sinai direct match: imaging"
     },
     {
       "title": "IT Consultant II - (SQL & EPIC Data Model)",
