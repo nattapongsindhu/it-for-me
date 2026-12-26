@@ -1,6 +1,6 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-26T07%3A07%3A17Z-blue?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-26T17%3A55%3A31Z-blue?style=flat-square)
 ![Jobs](https://img.shields.io/badge/Jobs_Found-89-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
@@ -41,7 +41,7 @@
 |--------|-------|
 | Total jobs found | 89 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-26T07:07:17Z |
+| Last updated | 2026-12-26T17:55:31Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-26T07:07:17Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-26T17:55:31Z_
