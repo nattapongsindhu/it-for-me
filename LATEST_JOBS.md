@@ -1,14 +1,14 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-25T19%3A12%3A18Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-88-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-26T07%3A07%3A17Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-89-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 25, 2026
+## Latest Jobs - December 26, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
@@ -25,13 +25,13 @@
 | Physician-VISN 5 Chief Medical Informatics Officer | Veterans Health Administration | Location Negotiable After Selection | Not listed | 200000 | 2026-12-23 | [Apply](https://www.usajobs.gov:443/job/897918100) |
 | Nurse - VISN 5 Clinical Contact Center Director | Veterans Health Administration | Location Negotiable After Selection | Not listed | 157255 | 2026-12-23 | [Apply](https://www.usajobs.gov:443/job/897918400) |
 | Medical Records Technician (Coder-Outpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 46979 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897522300) |
-| Supervisory Program Analyst -Temporary Promotion (NTE 1 Year) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 106437 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897498800) |
 | Medical Records Technician (CDIS) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897648000) |
+| Supervisory Program Analyst -Temporary Promotion (NTE 1 Year) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 106437 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897498800) |
 | Health System Specialist (Training Strategist) | Electronic Health Record Modernization | Multiple Locations | Not listed | 107446 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897724400) |
 | Motor Carrier Safety Specialist (Safety Investigator) | Federal Motor Carrier Safety Administration | Multiple Locations | Full Time | 50460 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897456600) |
-| IT Specialist | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 147945 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897448300) |
 | IT Software Engineer (Tech Force Dec 26) | Office of Personnel Management | Multiple Locations | Not listed | 125776 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897343300) |
 | Physician (Diagnostic Radiologist) | Veterans Health Administration | Anywhere in the U.S. (remote job) | 24 Hours | 300000 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897521300) |
+| Supervisory Protective Security Advisor | Cybersecurity and Infrastructure Security Agency | Location Negotiable After Selection | Not listed | 107446 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897441700) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 88 |
+| Total jobs found | 89 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-25T19:12:18Z |
+| Last updated | 2026-12-26T07:07:17Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 88 jobs
+- USAJobs: 89 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-25T19:12:18Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-26T07:07:17Z_
