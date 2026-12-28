@@ -1,17 +1,19 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-27T18%3A21%3A32Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-89-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-28T07%3A55%3A50Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-90-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
 
 ---
 
-## Latest Jobs - December 27, 2026
+## Latest Jobs - December 28, 2026
 
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
+| Supervisory Social Science Program Specialist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 89508 | 2026-12-28 | [Apply](https://www.usajobs.gov:443/job/897865900) |
+| Supervisory Health System Specialist | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-28 | [Apply](https://www.usajobs.gov:443/job/897625300) |
 | IT Specialist (System Analyst) | Deputy Assistant Secretary for Information and Technology | Location Negotiable After Selection | Not listed | 89508 | 2026-12-23 | [Apply](https://www.usajobs.gov:443/job/897826100) |
 | Physician - Diagnostic Radiologist | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 350000 | 2026-12-23 | [Apply](https://www.usajobs.gov:443/job/897839800) |
 | Medical Records Technician (Coder Inpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 36409 | 2026-12-23 | [Apply](https://www.usajobs.gov:443/job/897924800) |
@@ -30,8 +32,6 @@
 | Health System Specialist (Training Strategist) | Electronic Health Record Modernization | Multiple Locations | Not listed | 107446 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897724400) |
 | Motor Carrier Safety Specialist (Safety Investigator) | Federal Motor Carrier Safety Administration | Multiple Locations | Full Time | 50460 | 2026-12-22 | [Apply](https://www.usajobs.gov:443/job/897456600) |
 | IT Software Engineer (Tech Force Dec 26) | Office of Personnel Management | Multiple Locations | Not listed | 125776 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897343300) |
-| Physician (Diagnostic Radiologist) | Veterans Health Administration | Anywhere in the U.S. (remote job) | 24 Hours | 300000 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897521300) |
-| Supervisory Protective Security Advisor | Cybersecurity and Infrastructure Security Agency | Location Negotiable After Selection | Not listed | 107446 | 2026-12-21 | [Apply](https://www.usajobs.gov:443/job/897441700) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 89 |
+| Total jobs found | 90 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-27T18:21:32Z |
+| Last updated | 2026-12-28T07:55:50Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 89 jobs
+- USAJobs: 90 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-27T18:21:32Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-28T07:55:50Z_
