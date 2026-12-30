@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-30T07:47:10Z",
+  "updated": "2026-12-30T20:04:06Z",
   "zip": "90029",
   "radius_mi": 5,
   "count": 90,
   "jobs": [
+    {
+      "title": "Information Techonology (Cybersecurity)",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/898229000",
+      "salary": "76463",
+      "posted": "2026-12-30",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 76463.0,
+      "salary_hourly": 36.76
+    },
     {
       "title": "Medical Records Technician (Clinical Documentation Improvement Specialist, Inpatient and Outpatient)",
       "company": "Veterans Health Administration",
@@ -15,6 +27,18 @@
       "type": "",
       "salary_annual": 61722.0,
       "salary_hourly": 29.67
+    },
+    {
+      "title": "MEDICAL RECORDS TECH (CODER)- Auditor Inpatient/Outpatient",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/898306600",
+      "salary": "64453",
+      "posted": "2026-12-30",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 64453.0,
+      "salary_hourly": 30.99
     },
     {
       "title": "Management Analyst",
@@ -41,6 +65,18 @@
       "salary_hourly": 60.76
     },
     {
+      "title": "Supervisory General Engineer",
+      "company": "Defense Contract Management Agency",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/898253200",
+      "salary": "126783",
+      "posted": "2026-12-30",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 126783.0,
+      "salary_hourly": 60.95
+    },
+    {
       "title": "Supervisory Physical Security Specialist",
       "company": "Internal Revenue Service",
       "location": "Multiple Locations",
@@ -51,6 +87,18 @@
       "type": "Day Shift: Monday - Friday, start/stop times between 6:00 a.m. and 6:00 p.m.",
       "salary_annual": 125776.0,
       "salary_hourly": 60.47
+    },
+    {
+      "title": "Nurse (Clinical Risk Management Officer)",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/898313900",
+      "salary": "228000",
+      "posted": "2026-12-30",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 228000.0,
+      "salary_hourly": 109.62
     },
     {
       "title": "Information Technology Specialist (INFOSEC)",
@@ -92,7 +140,7 @@
       "title": "Supervisory Medical Records Technician (Inpatient Coder)",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/898082100",
+      "url": "https://www.usajobs.gov:443/job/898082000",
       "salary": "67970",
       "posted": "2026-12-29",
       "source": "USAJobs",
@@ -809,18 +857,6 @@
       "salary_hourly": 59.76
     },
     {
-      "title": "Supvy Detention & Deportation Officer-DFOD(Reemployed Annuitant & CTAP/ICTAP/RPL)(Term Appointment)",
-      "company": "Immigration and Customs Enforcement",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/890238200",
-      "salary": "152040",
-      "posted": "2026-10-26",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 152040.0,
-      "salary_hourly": 73.1
-    },
-    {
       "title": "Semester of Service Student Volunteer",
       "company": "U.S. Marshals Service",
       "location": "Multiple Locations",
@@ -917,18 +953,6 @@
       "salary_hourly": 1.0
     },
     {
-      "title": "Engineer (Palace Acquire Intern)",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887072300",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
       "title": "Compliance-Healthcare Risk Management Program Manager (O-5 Billet) Non-Supervisory",
       "company": "Immigration and Customs Enforcement",
       "location": "Location Negotiable After Selection",
@@ -981,18 +1005,6 @@
       "company": "Air Force Civilian Career Training",
       "location": "Multiple Locations",
       "url": "https://www.usajobs.gov:443/job/887071800",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Logistics Management Specialist",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/885616700",
       "salary": "50460",
       "posted": "2026-10-01",
       "source": "USAJobs",
@@ -1059,18 +1071,6 @@
       "type": "",
       "salary_annual": 385000.0,
       "salary_hourly": 185.1
-    },
-    {
-      "title": "Physical Science",
-      "company": "Department of the Air Force Headquarters",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/863324300",
-      "salary": "22584",
-      "posted": "2026-03-31",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 22584.0,
-      "salary_hourly": 10.86
     },
     {
       "title": "Information Technology",
