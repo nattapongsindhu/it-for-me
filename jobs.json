@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31T07:50:30Z",
+  "updated": "2026-12-31T20:24:58Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 89,
+  "count": 86,
   "jobs": [
     {
       "title": "Medical Records Technician (Coder-Outpatient and Inpatient)",
@@ -17,6 +17,42 @@
       "salary_hourly": 30.03
     },
     {
+      "title": "PROGRAM MANAGER - Not to Exceed 1 Year, May Be Extended to 5 Years",
+      "company": "Internal Revenue Service",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/898358500",
+      "salary": "125776",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "Tour of Duty: Monday - Friday Day Shift, Start and stop times between the hours of 6:00 a.m. and 6:00 p.m., 40 hours per week.",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
+    {
+      "title": "Health System Specialist- System Redesign Coordinator",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/898380600",
+      "salary": "106437",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 106437.0,
+      "salary_hourly": 51.17
+    },
+    {
+      "title": "Supervisory Social Services Assistant",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/898363400",
+      "salary": "74678",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 74678.0,
+      "salary_hourly": 35.9
+    },
+    {
       "title": "Electronic Engineer",
       "company": "Department of the Air Force Headquarters",
       "location": "Multiple Locations",
@@ -27,18 +63,6 @@
       "type": "",
       "salary_annual": 76463.0,
       "salary_hourly": 36.76
-    },
-    {
-      "title": "Economist",
-      "company": "Department of the Air Force Headquarters",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/898279900",
-      "salary": "63795",
-      "posted": "2026-12-31",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 63795.0,
-      "salary_hourly": 30.67
     },
     {
       "title": "Supervisory Supply Systems Analyst",
@@ -243,18 +267,6 @@
       "type": "",
       "salary_annual": 2080.0,
       "salary_hourly": 1.0
-    },
-    {
-      "title": "Health System Specialist- System Redesign Coordinator",
-      "company": "Veterans Health Administration",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/898145100",
-      "salary": "106437",
-      "posted": "2026-12-29",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
     },
     {
       "title": "Health System Specialist (Regional Quality Office)",
@@ -617,18 +629,6 @@
       "salary_hourly": 77.69
     },
     {
-      "title": "Physician (Psychiatry) Addiction Medicine, National Center for Warrior Independence",
-      "company": "Veterans Health Administration",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov:443/job/896606200",
-      "salary": "295000",
-      "posted": "2026-12-14",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 295000.0,
-      "salary_hourly": 141.83
-    },
-    {
       "title": "Aviation Safety Assistant  (Office Automation)",
       "company": "Federal Aviation Administration",
       "location": "FAA Nationwide-Selectee Remains in Current Duty Location",
@@ -821,18 +821,6 @@
       "salary_hourly": 59.76
     },
     {
-      "title": "Semester of Service Student Volunteer",
-      "company": "U.S. Marshals Service",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/888908900",
-      "salary": "0",
-      "posted": "2026-10-15",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": null,
-      "salary_hourly": null
-    },
-    {
       "title": "Deputy Chief, IHSC Special Operations Unit (O-6 Billet) Supervisory",
       "company": "Immigration and Customs Enforcement",
       "location": "Location Negotiable After Selection",
@@ -969,30 +957,6 @@
       "company": "Air Force Civilian Career Training",
       "location": "Multiple Locations",
       "url": "https://www.usajobs.gov:443/job/887071800",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Logistics Management Specialist",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/885616700",
-      "salary": "50460",
-      "posted": "2026-10-01",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 50460.0,
-      "salary_hourly": 24.26
-    },
-    {
-      "title": "Engineer (Palace Acquire Intern)",
-      "company": "Air Force Civilian Career Training",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/887072300",
       "salary": "50460",
       "posted": "2026-10-01",
       "source": "USAJobs",

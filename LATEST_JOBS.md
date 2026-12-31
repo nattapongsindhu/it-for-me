@@ -1,7 +1,7 @@
 # it-for-me legacy snapshot
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-31T07%3A50%3A30Z-blue?style=flat-square)
-![Jobs](https://img.shields.io/badge/Jobs_Found-89-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-31T20%3A24%3A58Z-blue?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs_Found-86-brightgreen?style=flat-square)
 ![ZIP](https://img.shields.io/badge/ZIP-90029_%285mi%29-informational?style=flat-square)
 
 > This file is a legacy snapshot produced from jobs.json for backward compatibility.
@@ -13,8 +13,10 @@
 | Title | Company | Location | Type | Salary | Posted | Link |
 |-------|---------|----------|------|--------|--------|------|
 | Medical Records Technician (Coder-Outpatient and Inpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 62470 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898320200) |
+| PROGRAM MANAGER - Not to Exceed 1 Year, May Be Extended to 5 Years | Internal Revenue Service | Multiple Locations | Tour of Duty: Monday - Friday Day Shift, Start and stop times between the hours of 6:00 a.m. and 6:00 p.m., 40 hours per week. | 125776 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898358500) |
+| Health System Specialist- System Redesign Coordinator | Veterans Health Administration | Location Negotiable After Selection | Not listed | 106437 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898380600) |
+| Supervisory Social Services Assistant | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 74678 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898363400) |
 | Electronic Engineer | Department of the Air Force Headquarters | Multiple Locations | Not listed | 76463 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898221300) |
-| Economist | Department of the Air Force Headquarters | Multiple Locations | Not listed | 63795 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898279900) |
 | Supervisory Supply Systems Analyst | Veterans Health Administration | Location Negotiable After Selection | Not listed | 125776 | 2026-12-31 | [Apply](https://www.usajobs.gov:443/job/898326900) |
 | Information Techonology (Cybersecurity) | Department of the Air Force Headquarters | Multiple Locations | Not listed | 76463 | 2026-12-30 | [Apply](https://www.usajobs.gov:443/job/898229000) |
 | Medical Records Technician (Clinical Documentation Improvement Specialist, Inpatient and Outpatient) | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 61722 | 2026-12-30 | [Apply](https://www.usajobs.gov:443/job/898109400) |
@@ -30,8 +32,6 @@
 | Medical Records Technician (Coder)-Auditor | Veterans Health Administration | Anywhere in the U.S. (remote job) | Not listed | 67290 | 2026-12-29 | [Apply](https://www.usajobs.gov:443/job/898147600) |
 | General Engineer | Defense Contract Management Agency | Location Negotiable After Selection | Not listed | 108306 | 2026-12-29 | [Apply](https://www.usajobs.gov:443/job/898124900) |
 | Supervisory Health Systems Specialist (Regional Operations Officer) | Veterans Health Administration | Multiple Locations | Not listed | 125776 | 2026-12-29 | [Apply](https://www.usajobs.gov:443/job/898185200) |
-| Health System Specialist (Regional Nursing Office) | Veterans Health Administration | Multiple Locations | Not listed | 146632 | 2026-12-29 | [Apply](https://www.usajobs.gov:443/job/898187400) |
-| Chief, Health Operations Unit (O-6 Billet) Supervisory | Immigration and Customs Enforcement | Location Negotiable After Selection | Not listed | 1 | 2026-12-29 | [Apply](https://www.usajobs.gov:443/job/898025500) |
 
 ---
 
@@ -39,13 +39,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Total jobs found | 89 |
+| Total jobs found | 86 |
 | Search area | 5 miles from ZIP 90029 |
-| Last updated | 2026-12-31T07:50:30Z |
+| Last updated | 2026-12-31T20:24:58Z |
 | Legacy update schedule | 06:00 + 18:00 UTC daily |
 
 **Sources:**
-- USAJobs: 89 jobs
+- USAJobs: 86 jobs
 
 ---
 
@@ -62,4 +62,4 @@ Legacy automation
 
 ---
 
-_Auto-generated legacy snapshot. Last run: 2026-12-31T07:50:30Z_
+_Auto-generated legacy snapshot. Last run: 2026-12-31T20:24:58Z_
