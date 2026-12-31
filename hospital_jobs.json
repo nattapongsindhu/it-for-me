@@ -1,26 +1,42 @@
 {
-  "updated": "2026-12-30T20:04:08Z",
-  "count": 3,
+  "updated": "2026-12-31T07:50:33Z",
+  "count": 4,
   "sources": [
     "Cedars-Sinai"
   ],
   "track_slug": "hospital-careers",
   "jobs": [
     {
-      "title": "Radiology Manager - CT Imaging - #1 Hospital in California! Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 23079",
+      "title": "CT Technologist II - 12-Hour Evening Shift - $7500 Hiring Incentive! Cedars-Sinai Medical Center Los Angeles, CA Imaging Req ID: 23216",
       "company": "Cedars-Sinai",
       "hospital_name": "Cedars-Sinai",
       "location": "Los Angeles, CA",
-      "url": "https://careers.cshs.org/job/los-angeles/radiology-manager-ct-imaging-1-hospital-in-california/252/104980667024",
+      "url": "https://careers.cshs.org/job/los-angeles/ct-technologist-ii-12-hour-evening-shift-7500-hiring-incentive/252/105258979696",
       "salary": "",
       "salary_annual": null,
       "salary_hourly": null,
       "posted": "",
       "source": "Hospital_Direct",
-      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/radiology-manager-ct-imaging-1-hospital-in-california/252/104980667024",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/ct-technologist-ii-12-hour-evening-shift-7500-hiring-incentive/252/105258979696",
       "track_slug": "hospital-careers",
       "type": "Open",
-      "match_reason": "Cedars-Sinai direct match: imaging"
+      "match_reason": "Cedars-Sinai direct match: imaging, technologist"
+    },
+    {
+      "title": "Lead BMET (Biomedical Equipment Technician) @ Marina Hospital - Mon-Friday, 8-Hour Shift Onsite",
+      "company": "Cedars-Sinai",
+      "hospital_name": "Cedars-Sinai",
+      "location": "Los Angeles, CA",
+      "url": "https://careers.cshs.org/job/los-angeles/lead-bmet-biomedical-equipment-technician-marina-hospital-mon-friday-8-hour-shift-onsite/252/105264648352",
+      "salary": "",
+      "salary_annual": null,
+      "salary_hourly": null,
+      "posted": "",
+      "source": "Hospital_Direct",
+      "source_key": "hospital_direct::cedars-sinai::https://careers.cshs.org/job/los-angeles/lead-bmet-biomedical-equipment-technician-marina-hospital-mon-friday-8-hour-shift-onsite/252/105264648352",
+      "track_slug": "hospital-careers",
+      "type": "Open",
+      "match_reason": "Cedars-Sinai direct match: bmet, biomedical, biomedical equipment"
     },
     {
       "title": "Surgical Technologist I - Days Cedars-Sinai Medical Center Los Angeles, CA Clinical Operations Req ID: 23148",

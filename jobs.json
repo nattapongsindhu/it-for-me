@@ -1,9 +1,57 @@
 {
-  "updated": "2026-12-30T20:04:06Z",
+  "updated": "2026-12-31T07:50:30Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 90,
+  "count": 89,
   "jobs": [
+    {
+      "title": "Medical Records Technician (Coder-Outpatient and Inpatient)",
+      "company": "Veterans Health Administration",
+      "location": "Anywhere in the U.S. (remote job)",
+      "url": "https://www.usajobs.gov:443/job/898320200",
+      "salary": "62470",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 62470.0,
+      "salary_hourly": 30.03
+    },
+    {
+      "title": "Electronic Engineer",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/898221300",
+      "salary": "76463",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 76463.0,
+      "salary_hourly": 36.76
+    },
+    {
+      "title": "Economist",
+      "company": "Department of the Air Force Headquarters",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/898279900",
+      "salary": "63795",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 63795.0,
+      "salary_hourly": 30.67
+    },
+    {
+      "title": "Supervisory Supply Systems Analyst",
+      "company": "Veterans Health Administration",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/898326900",
+      "salary": "125776",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
+    },
     {
       "title": "Information Techonology (Cybersecurity)",
       "company": "Department of the Air Force Headquarters",
@@ -77,18 +125,6 @@
       "salary_hourly": 60.95
     },
     {
-      "title": "Supervisory Physical Security Specialist",
-      "company": "Internal Revenue Service",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/898091900",
-      "salary": "125776",
-      "posted": "2026-12-30",
-      "source": "USAJobs",
-      "type": "Day Shift: Monday - Friday, start/stop times between 6:00 a.m. and 6:00 p.m.",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
       "title": "Nurse (Clinical Risk Management Officer)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -140,7 +176,7 @@
       "title": "Supervisory Medical Records Technician (Inpatient Coder)",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/898082000",
+      "url": "https://www.usajobs.gov:443/job/898082100",
       "salary": "67970",
       "posted": "2026-12-29",
       "source": "USAJobs",
@@ -281,18 +317,6 @@
       "salary_hourly": 51.17
     },
     {
-      "title": "Supervisory Social Science Program Specialist",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/897865900",
-      "salary": "89508",
-      "posted": "2026-12-28",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 89508.0,
-      "salary_hourly": 43.03
-    },
-    {
       "title": "Health System Specialist (Executive Assistant to the Regional Quality Officer)",
       "company": "Veterans Health Administration",
       "location": "Location Negotiable After Selection",
@@ -315,18 +339,6 @@
       "type": "",
       "salary_annual": 56247.0,
       "salary_hourly": 27.04
-    },
-    {
-      "title": "Supervisory Health System Specialist",
-      "company": "Veterans Health Administration",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/897625300",
-      "salary": "125776",
-      "posted": "2026-12-28",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
     },
     {
       "title": "Physician - Diagnostic Radiologist",
@@ -401,18 +413,6 @@
       "salary_hourly": 75.6
     },
     {
-      "title": "Medical Records Technician (Coder-Outpatient)",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/897522300",
-      "salary": "46979",
-      "posted": "2026-12-22",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 46979.0,
-      "salary_hourly": 22.59
-    },
-    {
       "title": "Medical Records Technician (CDIS)",
       "company": "Veterans Health Administration",
       "location": "Anywhere in the U.S. (remote job)",
@@ -423,18 +423,6 @@
       "type": "",
       "salary_annual": 61722.0,
       "salary_hourly": 29.67
-    },
-    {
-      "title": "Contract Administrator",
-      "company": "Defense Contract Management Agency",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/897493500",
-      "salary": "106437",
-      "posted": "2026-12-22",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 106437.0,
-      "salary_hourly": 51.17
     },
     {
       "title": "Chief of Staff",
@@ -629,28 +617,16 @@
       "salary_hourly": 77.69
     },
     {
-      "title": "Attorney Advisor (Counsel to the Deputy Director)",
-      "company": "Executive Office for Immigration Review",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896808400",
-      "salary": "125776",
-      "posted": "2026-12-16",
+      "title": "Physician (Psychiatry) Addiction Medicine, National Center for Warrior Independence",
+      "company": "Veterans Health Administration",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov:443/job/896606200",
+      "salary": "295000",
+      "posted": "2026-12-14",
       "source": "USAJobs",
       "type": "",
-      "salary_annual": 125776.0,
-      "salary_hourly": 60.47
-    },
-    {
-      "title": "Attorney Advisor (Counsel to the Director)",
-      "company": "Executive Office for Immigration Review",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/896808800",
-      "salary": "147945",
-      "posted": "2026-12-16",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 147945.0,
-      "salary_hourly": 71.13
+      "salary_annual": 295000.0,
+      "salary_hourly": 141.83
     },
     {
       "title": "Aviation Safety Assistant  (Office Automation)",
@@ -771,18 +747,6 @@
       "type": "40 hours per week. Junior Fellows must be available to begin work between 6:30 am and 9:30 am (ET) and end work between 3:00 pm and 6:00 pm (ET) Monday through Friday. Junior Fellows must attend mandatory orientation on May 17, 2027.",
       "salary_annual": 36337.6,
       "salary_hourly": 17.47
-    },
-    {
-      "title": "IT Cybersecurity Specialist",
-      "company": "Department of the Air Force Headquarters",
-      "location": "Multiple Locations",
-      "url": "https://www.usajobs.gov:443/job/893346100",
-      "salary": "52727",
-      "posted": "2026-11-19",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 52727.0,
-      "salary_hourly": 25.35
     },
     {
       "title": "SI Software Engineer",
@@ -1005,6 +969,30 @@
       "company": "Air Force Civilian Career Training",
       "location": "Multiple Locations",
       "url": "https://www.usajobs.gov:443/job/887071800",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
+    },
+    {
+      "title": "Logistics Management Specialist",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/885616700",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
+    },
+    {
+      "title": "Engineer (Palace Acquire Intern)",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/887072300",
       "salary": "50460",
       "posted": "2026-10-01",
       "source": "USAJobs",
