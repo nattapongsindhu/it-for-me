@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T20:40:30Z",
+  "updated": "2027-01-02T07:38:54Z",
   "zip": "90029",
   "radius_mi": 5,
-  "count": 88,
+  "count": 89,
   "jobs": [
     {
       "title": "Medical Records Technician (Coder-Outpatient and Inpatient)",
@@ -15,6 +15,18 @@
       "type": "",
       "salary_annual": 62470.0,
       "salary_hourly": 30.03
+    },
+    {
+      "title": "SUPERVISORY GOVERNMENT INFORMATION SPECIALIST",
+      "company": "Office of the Secretary of the Interior",
+      "location": "Location Negotiable After Selection",
+      "url": "https://www.usajobs.gov:443/job/898403300",
+      "salary": "147945",
+      "posted": "2026-12-31",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 147945.0,
+      "salary_hourly": 71.13
     },
     {
       "title": "PROGRAM MANAGER - Not to Exceed 1 Year, May Be Extended to 5 Years",
@@ -125,18 +137,6 @@
       "salary_hourly": 29.67
     },
     {
-      "title": "MEDICAL RECORDS TECH (CODER)- Auditor Inpatient/Outpatient",
-      "company": "Veterans Health Administration",
-      "location": "Anywhere in the U.S. (remote job)",
-      "url": "https://www.usajobs.gov:443/job/898306600",
-      "salary": "64453",
-      "posted": "2026-12-30",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 64453.0,
-      "salary_hourly": 30.99
-    },
-    {
       "title": "Management Analyst",
       "company": "Federal Aviation Administration",
       "location": "FAA Nationwide-Selectee Remains in Current Duty Location",
@@ -171,6 +171,18 @@
       "type": "",
       "salary_annual": 126783.0,
       "salary_hourly": 60.95
+    },
+    {
+      "title": "Supervisory Physical Security Specialist",
+      "company": "Internal Revenue Service",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/898091900",
+      "salary": "125776",
+      "posted": "2026-12-30",
+      "source": "USAJobs",
+      "type": "Day Shift: Monday - Friday, start/stop times between 6:00 a.m. and 6:00 p.m.",
+      "salary_annual": 125776.0,
+      "salary_hourly": 60.47
     },
     {
       "title": "Information Technology Specialist (INFOSEC)",
@@ -555,18 +567,6 @@
       "type": "",
       "salary_annual": 90925.0,
       "salary_hourly": 43.71
-    },
-    {
-      "title": "Emergency Management Specialist (O-5 Billet) Non-Supervisory",
-      "company": "Immigration and Customs Enforcement",
-      "location": "Location Negotiable After Selection",
-      "url": "https://www.usajobs.gov:443/job/897114000",
-      "salary": "1",
-      "posted": "2026-12-18",
-      "source": "USAJobs",
-      "type": "",
-      "salary_annual": 2080.0,
-      "salary_hourly": 1.0
     },
     {
       "title": "Managing Director - Operations",
@@ -981,6 +981,18 @@
       "company": "Air Force Civilian Career Training",
       "location": "Multiple Locations",
       "url": "https://www.usajobs.gov:443/job/887072300",
+      "salary": "50460",
+      "posted": "2026-10-01",
+      "source": "USAJobs",
+      "type": "",
+      "salary_annual": 50460.0,
+      "salary_hourly": 24.26
+    },
+    {
+      "title": "Operations Research Analyst",
+      "company": "Air Force Civilian Career Training",
+      "location": "Multiple Locations",
+      "url": "https://www.usajobs.gov:443/job/887073500",
       "salary": "50460",
       "posted": "2026-10-01",
       "source": "USAJobs",
